@@ -1,114 +1,123 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (27/11/2026)
+Segue nossa lista de vagas de hoje! (28/11/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Talent Sourcer**
-https://jobicy.com/jobs/164563-talent-sourcer
+**Staff Developer Relations Engineer**
+https://jobicy.com/jobs/164665-staff-developer-relations-engineer
 
-**Director, Customer Adoption & Digital Success**
-https://jobicy.com/jobs/164529-director-customer-adoption-digital-success
+**Strategic Account Executive, Transportation and Logistics**
+https://jobicy.com/jobs/164662-strategic-account-executive-transportation-and-logistics-2
 
-**Senior Customer Success Manager - EMEA**
-https://jobicy.com/jobs/164523-senior-customer-success-manager-emea-2
+**Lakebase Sales Specialist, Nordics**
+https://jobicy.com/jobs/164660-lakebase-sales-specialist-nordics-2
 
-**Background Investigator**
-https://jobicy.com/jobs/164520-background-investigator-2
+**Community Lead & Talent Acquisition Advisor - AMER**
+https://jobicy.com/jobs/164657-community-lead-talent-acquisition-advisor-amer
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Senior Software Engineer**
-https://jobicy.com/jobs/164556-senior-software-engineer-32
+**Truelogic Software: Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - LATAM**
+https://weworkremotely.com/remote-jobs/truelogic-software-senior-full-stack-engineer-react-node-backend-focused-real-estate-latam
 
-**Customer.io: Staff Software Engineer, Backend**
-https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend
+**Truelogic Software: Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Dominican Republic/Remote**
+https://weworkremotely.com/remote-jobs/truelogic-software-senior-full-stack-engineer-react-node-backend-focused-real-estate-dominican-republic-remote
 
-**Sezzle: Junior Software Engineer with Accounting Experience (LATAM)**
-https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam
+**Instacart: Director of Customer Success**
+https://weworkremotely.com/remote-jobs/instacart-director-of-customer-success
 
-**Clipboard: Workforce Management - Real Time Analyst**
-https://weworkremotely.com/remote-jobs/clipboard-workforce-management-real-time-analyst
+**Talkspace: Senior Software Engineer**
+https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Truelogic Software: Senior Data Engineer - Real Estate - Mexico**
-https://weworkremotely.com/remote-jobs/truelogic-software-senior-data-engineer-real-estate-mexico
+**AI Engineer (Remote - Contractor)**
+https://jobicy.com/jobs/164663-ai-engineer-remote-contractor
 
-**Truelogic Software: Senior QA Automation Engineer - Real Estate**
-https://weworkremotely.com/remote-jobs/truelogic-software-senior-qa-automation-engineer-real-estate
+**AI Engineer (FTC)**
+https://jobicy.com/jobs/164659-ai-engineer-ftc
+
+**Senior Backend Engineer, Identity and Access Management**
+https://jobicy.com/jobs/164632-senior-backend-engineer-identity-and-access-management
+
+**Truelogic Software: Quality Engineer (Automation JS/TS) - Software Industry**
+https://weworkremotely.com/remote-jobs/truelogic-software-quality-engineer-automation-js-ts-software-industry
 
 --- JAVA / SPRING BOOT ---
 
-**Glean: Enterprise Solutions Engineer, East**
-https://weworkremotely.com/remote-jobs/glean-enterprise-solutions-engineer-east
+**Data Engineer, AI & Analytics (Remote - Contractor)**
+https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor
+
+**Data Engineer, AI & Analytics (FTC)**
+https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc
 
 --- C# / .NET ---
 
-**BeyondTrust: Sr Director, Engineering**
-https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering
+**Senior Manager, Business Analytics - Strategic Modeling**
+https://jobicy.com/jobs/164656-senior-manager-business-analytics-strategic-modeling
 
-**TRM Labs: Lead Product Manager**
-https://weworkremotely.com/remote-jobs/trm-labs-lead-product-manager
+**Full Stack Engineer**
+https://jobicy.com/jobs/164652-full-stack-engineer-12
 
-**Hopper: Growth Product Manager, HTS Media**
-https://weworkremotely.com/remote-jobs/hopper-growth-product-manager-hts-media
+**Senior Ceph Storage Engineer- SRE**
+https://jobicy.com/jobs/164643-senior-ceph-storage-engineer-sre
 
-**Vultr: Senior Technical Program Manager, Physical Security**
-https://weworkremotely.com/remote-jobs/vultr-senior-technical-program-manager-physical-security
+**Manager - Treasury and Cash Operations**
+https://jobicy.com/jobs/164629-manager-treasury-and-cash-operations
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior Sales Compensation Analyst**
-https://jobicy.com/jobs/164552-senior-sales-compensation-analyst-2
+**Staff Platform Engineer | Observability**
+https://jobicy.com/jobs/164619-staff-platform-engineer-observability
 
-**Senior SRE / Infrastructure Engineer (m/f/d)**
-https://www.arbeitnow.com/jobs/companies/simscale-gmbh/senior-sre-infrastructure-engineer-munich-295676
+**Staff Platform Engineer**
+https://jobicy.com/jobs/164617-staff-platform-engineer-5
 
-**Keeper Security: Google Cloud & Gemini Enterprise Administrator**
-https://weworkremotely.com/remote-jobs/keeper-security-google-cloud-gemini-enterprise-administrator
+**Staff Corporate Network Engineer | CorpIT**
+https://jobicy.com/jobs/164615-staff-corporate-network-engineer-corpit
 
-**OKX: Head of Tax Information Reporting**
-https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1
+**ElevenLabs: Deployment Strategist Lead - India**
+https://weworkremotely.com/remote-jobs/elevenlabs-deployment-strategist-lead-india
 
 --- GO ---
 
-**Brazilian Subject Matter Expert in TV & Movies**
-https://jobicy.com/jobs/164570-brazilian-subject-matter-expert-in-tv-movies
+**Staff Product Manager | Referral Program and Client Management**
+https://jobicy.com/jobs/164624-staff-product-manager-referral-program-and-client-management
 
-**Brazilian Subject Matter Expert in Home & Garden**
-https://jobicy.com/jobs/164568-brazilian-subject-matter-expert-in-home-garden
+**Senior Director of Growth, Web Strategy & Operations**
+https://jobicy.com/jobs/164613-senior-director-of-growth-web-strategy-operations
 
-**Brazilian Subject Matter Expert in Games, Puzzles & Play**
-https://jobicy.com/jobs/164567-brazilian-subject-matter-expert-in-games-puzzles-play
+**Head of Growth, Web Strategy & Digital Experience**
+https://jobicy.com/jobs/164611-head-of-growth-web-strategy-digital-experience
 
-**Brazilian Subject Matter Expert in Fashion & Style**
-https://jobicy.com/jobs/164566-brazilian-subject-matter-expert-in-fashion-style
+**Director of Brand Strategy**
+https://jobicy.com/jobs/164609-director-of-brand-strategy
 
 --- RUBY ON RAILS ---
 
-**Tilt: Manager, Strategic Sourcing**
-https://weworkremotely.com/remote-jobs/tilt-manager-strategic-sourcing
+**EVERSANA: Field Access Manager - Diabetes - Cleveland/Columbus**
+https://weworkremotely.com/remote-jobs/eversana-field-access-manager-diabetes-cleveland-columbus
 
-**Volkswagen AG: Middle Contact Center Agent (Roadside Assistance)**
-https://weworkremotely.com/remote-jobs/volkswagen-ag-middle-contact-center-agent-roadside-assistance
+**AbbVie: Specialty Representative - Metabolics - Brooklyn, Queens, Staten Island, NY**
+https://weworkremotely.com/remote-jobs/abbvie-specialty-representative-metabolics-brooklyn-queens-staten-island-ny
 
-**One World Global Services: Greek: Wolof**
-https://weworkremotely.com/remote-jobs/one-world-global-services-greek-wolof
+**SGS: Sr. Sales Executive – General Safety/ Field Evaluations**
+https://weworkremotely.com/remote-jobs/sgs-sr-sales-executive-general-safety-field-evaluations
 
-**Cypress Global Services, Inc: Customer Support Rep (CSR) US Night shift - Work from home**
-https://weworkremotely.com/remote-jobs/cypress-global-services-inc-customer-support-rep-csr-us-night-shift-work-from-home
+**Continental: Territory Sales Manager - Northeast - Commercial Specialty Tires**
+https://weworkremotely.com/remote-jobs/continental-territory-sales-manager-northeast-commercial-specialty-tires
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Analytics Engineer, Finance**
-https://jobicy.com/jobs/164543-senior-analytics-engineer-finance
+**Senior Technical Account Manager (AMER)**
+https://jobicy.com/jobs/164646-senior-technical-account-manager-amer
 
-**Tax Manager**
-https://jobicy.com/jobs/164542-tax-manager-2
+**Compliance Lead, Japan**
+https://jobicy.com/jobs/164620-compliance-lead-japan
 
-**Staff Software Engineer**
-https://jobicy.com/jobs/164537-staff-software-engineer-18
+**Binance Accelerator Program - User Communications Specialist (Chinese Content)**
+https://jobicy.com/jobs/164612-binance-accelerator-program-user-communications-specialist-chinese-content
 
-**Enterprise Sales Engineer - UK**
-https://jobicy.com/jobs/164519-enterprise-sales-engineer-uk-3
+**Account Executive, Product Sales Specialist (SAAS) - DACH**
+https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-saas-dach-497523
 
