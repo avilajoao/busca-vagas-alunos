@@ -1,123 +1,115 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (28/11/2026)
+Segue nossa lista de vagas de hoje! (29/11/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Staff Developer Relations Engineer**
-https://jobicy.com/jobs/164665-staff-developer-relations-engineer
+**Senior Producer**
+https://jobicy.com/jobs/164881-senior-producer
 
-**Strategic Account Executive, Transportation and Logistics**
-https://jobicy.com/jobs/164662-strategic-account-executive-transportation-and-logistics-2
+**Manager, CCR Analytics**
+https://jobicy.com/jobs/164880-manager-ccr-analytics
 
-**Lakebase Sales Specialist, Nordics**
-https://jobicy.com/jobs/164660-lakebase-sales-specialist-nordics-2
+**Staff AI Engineer**
+https://jobicy.com/jobs/164866-staff-ai-engineer-3
 
-**Community Lead & Talent Acquisition Advisor - AMER**
-https://jobicy.com/jobs/164657-community-lead-talent-acquisition-advisor-amer
+**Site Reliability Engineer in Hardware Infrastructure**
+https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Truelogic Software: Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - LATAM**
-https://weworkremotely.com/remote-jobs/truelogic-software-senior-full-stack-engineer-react-node-backend-focused-real-estate-latam
-
-**Truelogic Software: Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Dominican Republic/Remote**
-https://weworkremotely.com/remote-jobs/truelogic-software-senior-full-stack-engineer-react-node-backend-focused-real-estate-dominican-republic-remote
-
-**Instacart: Director of Customer Success**
-https://weworkremotely.com/remote-jobs/instacart-director-of-customer-success
-
-**Talkspace: Senior Software Engineer**
-https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer
+**Glean: Resident Solutions Architect**
+https://weworkremotely.com/remote-jobs/glean-resident-solutions-architect
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**AI Engineer (Remote - Contractor)**
-https://jobicy.com/jobs/164663-ai-engineer-remote-contractor
+**Manual QA Engineer (Game Client)**
+https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3
 
-**AI Engineer (FTC)**
-https://jobicy.com/jobs/164659-ai-engineer-ftc
+**Manager Software Test Automation**
+https://jobicy.com/jobs/164860-manager-software-test-automation-2
 
-**Senior Backend Engineer, Identity and Access Management**
-https://jobicy.com/jobs/164632-senior-backend-engineer-identity-and-access-management
+--- ANGULAR ---
 
-**Truelogic Software: Quality Engineer (Automation JS/TS) - Software Industry**
-https://weworkremotely.com/remote-jobs/truelogic-software-quality-engineer-automation-js-ts-software-industry
+**NielsenIQ: Principal Software Engineer**
+https://weworkremotely.com/remote-jobs/nielseniq-principal-software-engineer
 
 --- JAVA / SPRING BOOT ---
 
-**Data Engineer, AI & Analytics (Remote - Contractor)**
-https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor
-
-**Data Engineer, AI & Analytics (FTC)**
-https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc
+**Glean: Platform Security Engineer**
+https://weworkremotely.com/remote-jobs/glean-platform-security-engineer
 
 --- C# / .NET ---
 
-**Senior Manager, Business Analytics - Strategic Modeling**
-https://jobicy.com/jobs/164656-senior-manager-business-analytics-strategic-modeling
+**EVERSANA: Sr Project Manager**
+https://weworkremotely.com/remote-jobs/eversana-sr-project-manager
 
-**Full Stack Engineer**
-https://jobicy.com/jobs/164652-full-stack-engineer-12
+**NielsenIQ: Senior Research Manager**
+https://weworkremotely.com/remote-jobs/nielseniq-senior-research-manager
 
-**Senior Ceph Storage Engineer- SRE**
-https://jobicy.com/jobs/164643-senior-ceph-storage-engineer-sre
+**M3USA: Expert Network Project Assistant**
+https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant
 
-**Manager - Treasury and Cash Operations**
-https://jobicy.com/jobs/164629-manager-treasury-and-cash-operations
+**Sibylline Ltd: Embedded Threat Intelligence Analyst Team Lead**
+https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst-team-lead
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Staff Platform Engineer | Observability**
-https://jobicy.com/jobs/164619-staff-platform-engineer-observability
+**Business Intelligence Data Architect**
+https://jobicy.com/jobs/164861-business-intelligence-data-architect-2
 
-**Staff Platform Engineer**
-https://jobicy.com/jobs/164617-staff-platform-engineer-5
+**LLM Engineer — Post-Training (Remote - UK)**
+https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk
 
-**Staff Corporate Network Engineer | CorpIT**
-https://jobicy.com/jobs/164615-staff-corporate-network-engineer-corpit
+**LLM Engineer — Post-Training (Remote - Netherlands)**
+https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands
 
-**ElevenLabs: Deployment Strategist Lead - India**
-https://weworkremotely.com/remote-jobs/elevenlabs-deployment-strategist-lead-india
+**Senior Systems HPC Engineer**
+https://jobicy.com/jobs/164845-senior-systems-hpc-engineer-2
 
 --- GO ---
 
-**Staff Product Manager | Referral Program and Client Management**
-https://jobicy.com/jobs/164624-staff-product-manager-referral-program-and-client-management
+**English to Spanish Latin America Automotive Linguist**
+https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist
 
-**Senior Director of Growth, Web Strategy & Operations**
-https://jobicy.com/jobs/164613-senior-director-of-growth-web-strategy-operations
+**English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content**
+https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2
 
-**Head of Growth, Web Strategy & Digital Experience**
-https://jobicy.com/jobs/164611-head-of-growth-web-strategy-digital-experience
+**Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)**
+https://jobicy.com/jobs/164839-senior-software-engineer-agentic-search-web-rendering-chromium-2
 
-**Director of Brand Strategy**
-https://jobicy.com/jobs/164609-director-of-brand-strategy
+**Senior Data Scientist**
+https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639
 
 --- RUBY ON RAILS ---
 
-**EVERSANA: Field Access Manager - Diabetes - Cleveland/Columbus**
-https://weworkremotely.com/remote-jobs/eversana-field-access-manager-diabetes-cleveland-columbus
+**Senior Software Engineer (YDB Team)**
+https://jobicy.com/jobs/164841-senior-software-engineer-ydb-team-2
 
-**AbbVie: Specialty Representative - Metabolics - Brooklyn, Queens, Staten Island, NY**
-https://weworkremotely.com/remote-jobs/abbvie-specialty-representative-metabolics-brooklyn-queens-staten-island-ny
+**J.S. Held LLC: Senior Consultant, Program Operations**
+https://weworkremotely.com/remote-jobs/j-s-held-llc-senior-consultant-program-operations
 
-**SGS: Sr. Sales Executive – General Safety/ Field Evaluations**
-https://weworkremotely.com/remote-jobs/sgs-sr-sales-executive-general-safety-field-evaluations
+**Averna: Test Equipment Planner (English version)**
+https://weworkremotely.com/remote-jobs/averna-test-equipment-planner-english-version
 
-**Continental: Territory Sales Manager - Northeast - Commercial Specialty Tires**
-https://weworkremotely.com/remote-jobs/continental-territory-sales-manager-northeast-commercial-specialty-tires
+**SGS: Freelance Social Systems Lead Auditor**
+https://weworkremotely.com/remote-jobs/sgs-freelance-social-systems-lead-auditor
+
+--- BANCOS DE DADOS (SQL / NOSQL) ---
+
+**Anthropic: Data Center Controls Engineer**
+https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Technical Account Manager (AMER)**
-https://jobicy.com/jobs/164646-senior-technical-account-manager-amer
+**Affiliate Manager (Remote - Turkey)**
+https://jobicy.com/jobs/164857-affiliate-manager-remote-turkey
 
-**Compliance Lead, Japan**
-https://jobicy.com/jobs/164620-compliance-lead-japan
+**Affiliate Manager (Remote - Bulgaria)**
+https://jobicy.com/jobs/164856-affiliate-manager-remote-bulgaria
 
-**Binance Accelerator Program - User Communications Specialist (Chinese Content)**
-https://jobicy.com/jobs/164612-binance-accelerator-program-user-communications-specialist-chinese-content
+**Performance Marketer (Remote - Spain)**
+https://jobicy.com/jobs/164855-performance-marketer-remote-spain
 
-**Account Executive, Product Sales Specialist (SAAS) - DACH**
-https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-saas-dach-497523
+**Affiliate Manager (Remote - Lithuania)**
+https://jobicy.com/jobs/164854-affiliate-manager-remote-lithuania
 
