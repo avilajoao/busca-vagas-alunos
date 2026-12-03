@@ -1,102 +1,105 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (02/12/2026)
+Segue nossa lista de vagas de hoje! (03/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Regional Marketing Associate | East or Central US | Remote**
-https://jobicy.com/jobs/158397-regional-marketing-associate-east-or-central-us-remote
+**Customer Growth**
+https://jobicy.com/jobs/165561-customer-growth
 
-**Senior ML Data Scientist - Women’s Health**
-https://jobicy.com/jobs/158390-senior-ml-data-scientist-womens-health
+**Staff Product Manager, Fleet Software**
+https://jobicy.com/jobs/154373-staff-product-manager-fleet-software
 
-**Netsuite Systems Manager | EST Canada | Remote**
-https://jobicy.com/jobs/158382-netsuite-systems-manager-est-canada-remote
+**Senior Manager, Global Benefits**
+https://jobicy.com/jobs/158544-senior-manager-global-benefits
 
-**Project Manager**
-https://jobicy.com/jobs/158380-project-manager-8
+**Senior Professional Services Project Manager (EMEA)**
+https://jobicy.com/jobs/158540-senior-professional-services-project-manager-emea
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Growth PM**
-https://jobicy.com/jobs/158342-growth-pm
+**Sezzle: Senior Database Reliability Engineer**
+https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer
 
-**Senior/Leading Software Engineer (fintech)**
-https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435
-
-**Reddit: Principal UX Engineer, Ads**
-https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads
-
-**MetaMask: Product Designer, Money**
-https://weworkremotely.com/remote-jobs/metamask-product-designer-money
+**Twilio: Personalized Support Manager**
+https://weworkremotely.com/remote-jobs/twilio-personalized-support-manager
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Affirm: Implementation Specialist I**
-https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i
+**Online Support Representative**
+https://jobicy.com/jobs/158534-online-support-representative
+
+**Technical Support Engineer - night shifts**
+https://jobicy.com/jobs/158523-technical-support-engineer-night-shifts
+
+**Bounteous: Lead Forward Deployed Engineer**
+https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer
+
+**Doximity: Senior Software Engineer**
+https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer
 
 --- JAVA / SPRING BOOT ---
 
-**Reddit: Principal Software Engineer, Infrastructure**
-https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure
+**Senior Software Developer**
+https://jobicy.com/jobs/151981-senior-software-developer
 
-**Fivetran : Competitive Intelligence Specialist**
-https://weworkremotely.com/remote-jobs/fivetran-competitive-intelligence-specialist
+**Software Development Engineer III, MuleSoft**
+https://jobicy.com/jobs/158553-software-development-engineer-iii-mulesoft
 
-**Ping Identity: Senior Engineering Manager - Developer Platform (DevEx)**
-https://weworkremotely.com/remote-jobs/ping-identity-senior-engineering-manager-developer-platform-devex
+**Databricks: Solutions Architect - Manufacturing**
+https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing
+
+**Smartsheet: Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)**
+https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria
 
 --- C# / .NET ---
 
-**Netrix Global: Senior Legal VDI Support**
-https://weworkremotely.com/remote-jobs/netrix-global-senior-legal-vdi-support
-
-**TRM Labs: Recruiting Coordinator (Contract)**
-https://weworkremotely.com/remote-jobs/trm-labs-recruiting-coordinator-contract
+**Illumio: Managing Partner Account Director**
+https://weworkremotely.com/remote-jobs/illumio-managing-partner-account-director
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Forward Deployed Engineer - Software Engineer - United Kingdom**
-https://jobicy.com/jobs/158357-forward-deployed-engineer-software-engineer-united-kingdom
+**Manager of Bioinformatics (Oncology Product Development)**
+https://jobicy.com/jobs/158508-manager-of-bioinformatics-oncology-product-development
 
-**Finance Data Scientist**
-https://jobicy.com/jobs/158354-finance-data-scientist
+**Staff/Senior Software Engineer - Cloud Platform Engineering**
+https://jobicy.com/jobs/158483-staff-senior-software-engineer-cloud-platform-engineering
 
-**Twilio: Machine Learning Engineer 4**
-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4
-
-**Affirm: Analytics Manager, Full Stack**
-https://weworkremotely.com/remote-jobs/affirm-analytics-manager-full-stack
+**Veracode: AI Security Engineer**
+https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer
 
 --- GO ---
 
-**Staff Software Engineer - Databases SRE | Spain | Remote**
-https://jobicy.com/jobs/158324-staff-software-engineer-databases-sre-spain-remote
+**Marketing & Communications Manager, France & EU**
+https://jobicy.com/jobs/158518-marketing-communications-manager-france-eu
 
-**Staff Software Engineer - Databases SRE | Ireland | Remote**
-https://jobicy.com/jobs/158320-staff-software-engineer-databases-sre-ireland-remote
+**Subject Matter Expert (Lean Six Sigma and Lean/ DEVOPS INSTITUTE)**
+https://www.arbeitnow.com/jobs/companies/peoplecert/remote-subject-matter-expert-lean-six-sigma-and-lean-devops-institute-germany-121570
 
-**Principal Technical Marketing Engineer | US | Remote**
-https://jobicy.com/jobs/158392-principal-technical-marketing-engineer-us-remote
+**Veeva Systems: HCP Access - Product Manager**
+https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager
 
-**Netsuite Systems Manager | EST United States | Remote**
-https://jobicy.com/jobs/158387-netsuite-systems-manager-est-united-states-remote
+**Grafana Labs: Principal Technical Marketing Engineer  | Germany | Remote**
+https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-germany-remote
 
 --- RUBY ON RAILS ---
 
-**Keeper Security: Manager, GTM Governance**
-https://weworkremotely.com/remote-jobs/keeper-security-manager-gtm-governance
+**Samsara: Creative Director**
+https://weworkremotely.com/remote-jobs/samsara-creative-director
+
+**Coinbase: Analyst II, Treasury Operations**
+https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Product Manager, Heart Health**
-https://jobicy.com/jobs/158400-senior-product-manager-heart-health
+**Senior Solutions Engineer, East (Federal)**
+https://jobicy.com/jobs/165570-senior-solutions-engineer-east-federal
 
-**Vice President of Retail, APAC**
-https://jobicy.com/jobs/158329-vice-president-of-retail-apac
+**Principal Analyst, Data Integration**
+https://jobicy.com/jobs/147852-principal-analyst-data-integration
 
-**Account Director, Central Banks & Regulators (EMEA)**
-https://jobicy.com/jobs/158339-account-director-central-banks-regulators-emea
+**Associate General Counsel, Ads Product**
+https://jobicy.com/jobs/158552-associate-general-counsel-ads-product
 
-**Staff Software Engineer - Databases SRE | Germany | Remote**
-https://jobicy.com/jobs/158315-staff-software-engineer-databases-sre-germany-remote
+**Manager of Statistical Programming**
+https://jobicy.com/jobs/158515-manager-of-statistical-programming
 
