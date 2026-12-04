@@ -1,105 +1,131 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (03/12/2026)
+Segue nossa lista de vagas de hoje! (04/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Customer Growth**
-https://jobicy.com/jobs/165561-customer-growth
+**Brand Performance Marketer**
+https://jobicy.com/jobs/167426-brand-performance-marketer
 
-**Staff Product Manager, Fleet Software**
-https://jobicy.com/jobs/154373-staff-product-manager-fleet-software
+**Senior Financial Operations Analyst**
+https://jobicy.com/jobs/167421-senior-financial-operations-analyst
 
-**Senior Manager, Global Benefits**
-https://jobicy.com/jobs/158544-senior-manager-global-benefits
+**Alliance Marketing Manager**
+https://jobicy.com/jobs/167419-alliance-marketing-manager
 
-**Senior Professional Services Project Manager (EMEA)**
-https://jobicy.com/jobs/158540-senior-professional-services-project-manager-emea
+**Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote**
+https://jobicy.com/jobs/167406-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Sezzle: Senior Database Reliability Engineer**
-https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer
+**SMM&Comms Specialist**
+https://jobicy.com/jobs/167415-smm-comms-specialist
 
-**Twilio: Personalized Support Manager**
-https://weworkremotely.com/remote-jobs/twilio-personalized-support-manager
+**Senior Solution Architect (German speaking)**
+https://jobicy.com/jobs/167413-senior-solution-architect-german-speaking
+
+**AI Software Engineer (m/f/d)**
+https://jobicy.com/jobs/167184-ai-software-engineer-m-f-d
+
+**Lemon.io: Senior .NET Developer**
+https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Online Support Representative**
-https://jobicy.com/jobs/158534-online-support-representative
+**Quality Platform Lead**
+https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167
 
-**Technical Support Engineer - night shifts**
-https://jobicy.com/jobs/158523-technical-support-engineer-night-shifts
+**ClickHouse: Sr. Software Engineer - Control Plane Platform**
+https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform
 
-**Bounteous: Lead Forward Deployed Engineer**
-https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer
+**Databricks: Associate Forward Deployed Engineer (FDE)**
+https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde
 
-**Doximity: Senior Software Engineer**
-https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer
+**Sezzle: Junior Software Engineer (Brazil)**
+https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil
 
 --- JAVA / SPRING BOOT ---
 
-**Senior Software Developer**
-https://jobicy.com/jobs/151981-senior-software-developer
+**Hazelcast: Sales Engineer (UK)**
+https://weworkremotely.com/remote-jobs/hazelcast-sales-engineer-uk
 
-**Software Development Engineer III, MuleSoft**
-https://jobicy.com/jobs/158553-software-development-engineer-iii-mulesoft
+**Reddit: Engineering Manager, Reddit Perspectives**
+https://weworkremotely.com/remote-jobs/reddit-engineering-manager-reddit-perspectives
 
-**Databricks: Solutions Architect - Manufacturing**
-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing
-
-**Smartsheet: Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)**
-https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria
+**Keeper Security: QA Analyst, Keeper App (Backend & Platform)**
+https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform
 
 --- C# / .NET ---
 
-**Illumio: Managing Partner Account Director**
-https://weworkremotely.com/remote-jobs/illumio-managing-partner-account-director
+**Climavision: Data Platform Engineer**
+https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer
+
+**Avery Dennison: Regional Account Manager (Remote - Chicago, IL or Milwaukee, WI)**
+https://weworkremotely.com/remote-jobs/avery-dennison-regional-account-manager-remote-chicago-il-or-milwaukee-wi
+
+**Machinio: Sales Development Representative, North America**
+https://weworkremotely.com/remote-jobs/machinio-sales-development-representative-north-america
+
+**M3USA: Account Manager (Remote)**
+https://weworkremotely.com/remote-jobs/m3usa-account-manager-remote
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Manager of Bioinformatics (Oncology Product Development)**
-https://jobicy.com/jobs/158508-manager-of-bioinformatics-oncology-product-development
+**Senior Risk Analyst**
+https://jobicy.com/jobs/167427-senior-risk-analyst
 
-**Staff/Senior Software Engineer - Cloud Platform Engineering**
-https://jobicy.com/jobs/158483-staff-senior-software-engineer-cloud-platform-engineering
+**Senior MLOps Engineer - Edge**
+https://jobicy.com/jobs/167194-senior-mlops-engineer-edge
 
-**Veracode: AI Security Engineer**
-https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer
+**Security Lead (Remote - Portugal)**
+https://jobicy.com/jobs/166983-security-lead-remote-portugal-2
+
+**Staff Data Scientist**
+https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690
 
 --- GO ---
 
-**Marketing & Communications Manager, France & EU**
-https://jobicy.com/jobs/158518-marketing-communications-manager-france-eu
+**Machinio: Sales Development Representative (fluent in German)**
+https://weworkremotely.com/remote-jobs/machinio-sales-development-representative-fluent-in-german
 
-**Subject Matter Expert (Lean Six Sigma and Lean/ DEVOPS INSTITUTE)**
-https://www.arbeitnow.com/jobs/companies/peoplecert/remote-subject-matter-expert-lean-six-sigma-and-lean-devops-institute-germany-121570
+**Docker: Senior Security Engineer, Detection and Response**
+https://weworkremotely.com/remote-jobs/docker-senior-security-engineer-detection-and-response
 
-**Veeva Systems: HCP Access - Product Manager**
-https://weworkremotely.com/remote-jobs/veeva-systems-hcp-access-product-manager
+**ClickHouse: Langfuse - Product Designer**
+https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer
 
-**Grafana Labs: Principal Technical Marketing Engineer  | Germany | Remote**
-https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-germany-remote
+**Ping Identity: Senior Site Reliability Engineer**
+https://weworkremotely.com/remote-jobs/ping-identity-senior-site-reliability-engineer
 
 --- RUBY ON RAILS ---
 
-**Samsara: Creative Director**
-https://weworkremotely.com/remote-jobs/samsara-creative-director
+**Head of Legal & Compliance**
+https://jobicy.com/jobs/167449-head-of-legal-compliance
 
-**Coinbase: Analyst II, Treasury Operations**
-https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations
+**Senior Technical Registry Officer**
+https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-senior-technical-registry-officer-geneva-141227
+
+**Samsara: Digital Customer Success Manager, AI & Automation**
+https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation
+
+**Coinbase: Payments Infrastructure Product Manager**
+https://weworkremotely.com/remote-jobs/coinbase-payments-infrastructure-product-manager
+
+--- BANCOS DE DADOS (SQL / NOSQL) ---
+
+**Reddit: Senior Backend Engineer, Compliance Engineering**
+https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Solutions Engineer, East (Federal)**
-https://jobicy.com/jobs/165570-senior-solutions-engineer-east-federal
+**Global Key Accounts Director**
+https://jobicy.com/jobs/167445-global-key-accounts-director
 
-**Principal Analyst, Data Integration**
-https://jobicy.com/jobs/147852-principal-analyst-data-integration
+**Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT**
+https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085
 
-**Associate General Counsel, Ads Product**
-https://jobicy.com/jobs/158552-associate-general-counsel-ads-product
+**Website Localization Tester (Tech Marketing) – Website UAT**
+https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748
 
-**Manager of Statistical Programming**
-https://jobicy.com/jobs/158515-manager-of-statistical-programming
+**Legal & Policy Reviewer – Website Localization | Multiple Languages**
+https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-reviewer-website-localization-multiple-languages-168663
 
