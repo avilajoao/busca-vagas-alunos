@@ -1,131 +1,120 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (04/12/2026)
+Segue nossa lista de vagas de hoje! (05/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Brand Performance Marketer**
-https://jobicy.com/jobs/167426-brand-performance-marketer
+**Azure Data Architect**
+https://jobicy.com/jobs/167555-azure-data-architect
 
-**Senior Financial Operations Analyst**
-https://jobicy.com/jobs/167421-senior-financial-operations-analyst
+**Full Stack AI Engineer**
+https://jobicy.com/jobs/167549-full-stack-ai-engineer-2
 
-**Alliance Marketing Manager**
-https://jobicy.com/jobs/167419-alliance-marketing-manager
+**Technical Industry Development Manager – Cooling**
+https://jobicy.com/jobs/167538-technical-industry-development-manager-cooling
 
-**Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote**
-https://jobicy.com/jobs/167406-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote
+**Senior Manager, Data Center Technology & Architecture Programs**
+https://jobicy.com/jobs/167534-senior-manager-data-center-technology-architecture-programs
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**SMM&Comms Specialist**
-https://jobicy.com/jobs/167415-smm-comms-specialist
+**Fullstack Software Engineer**
+https://jobicy.com/jobs/167520-fullstack-software-engineer
 
-**Senior Solution Architect (German speaking)**
-https://jobicy.com/jobs/167413-senior-solution-architect-german-speaking
+**Staff Product Designer, Design Systems**
+https://jobicy.com/jobs/167511-staff-product-designer-design-systems
 
-**AI Software Engineer (m/f/d)**
-https://jobicy.com/jobs/167184-ai-software-engineer-m-f-d
+**Climavision: Senior Staff Product Designer (Design Lead)**
+https://weworkremotely.com/remote-jobs/climavision-senior-staff-product-designer-design-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Lemon.io: Senior .NET Developer**
-https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer
+**Miratech: Middle Full-Stack Engineer (React, Java)**
+https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Quality Platform Lead**
-https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167
+**Miratech: Software Development Engineer in Test**
+https://weworkremotely.com/remote-jobs/miratech-software-development-engineer-in-test?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**ClickHouse: Sr. Software Engineer - Control Plane Platform**
-https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform
+**Truelogic Software: Senior SDET - Real Estate**
+https://weworkremotely.com/remote-jobs/truelogic-software-senior-sdet-real-estate?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
 
-**Databricks: Associate Forward Deployed Engineer (FDE)**
-https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde
+**Reddit: Front End Software Engineer, Consumer Engineering**
+https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
-**Sezzle: Junior Software Engineer (Brazil)**
-https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil
+**Databricks: Forward Deployed Engineer**
+https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
 --- JAVA / SPRING BOOT ---
 
-**Hazelcast: Sales Engineer (UK)**
-https://weworkremotely.com/remote-jobs/hazelcast-sales-engineer-uk
-
-**Reddit: Engineering Manager, Reddit Perspectives**
-https://weworkremotely.com/remote-jobs/reddit-engineering-manager-reddit-perspectives
+**Miratech: Senior Programmable Voice Engineer (CX Platform)**
+https://weworkremotely.com/remote-jobs/miratech-senior-programmable-voice-engineer-cx-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
 **Keeper Security: QA Analyst, Keeper App (Backend & Platform)**
-https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform
+https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+**Affirm: Implementation Specialist I**
+https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
 --- C# / .NET ---
 
-**Climavision: Data Platform Engineer**
-https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer
+**Jibble Group: Site Reliability Engineer (DevOps)**
+https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Avery Dennison: Regional Account Manager (Remote - Chicago, IL or Milwaukee, WI)**
-https://weworkremotely.com/remote-jobs/avery-dennison-regional-account-manager-remote-chicago-il-or-milwaukee-wi
+**AECOM: Senior ICT Designer, Remote (US)**
+https://weworkremotely.com/remote-jobs/aecom-senior-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
-**Machinio: Sales Development Representative, North America**
-https://weworkremotely.com/remote-jobs/machinio-sales-development-representative-north-america
+**Avery Dennison: Business Process Owner (BPO) -  Inventory & Logistics ERP (1-Year Temporary Position)**
+https://weworkremotely.com/remote-jobs/avery-dennison-business-process-owner-bpo-inventory-logistics-erp-1-year-temporary-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**M3USA: Account Manager (Remote)**
-https://weworkremotely.com/remote-jobs/m3usa-account-manager-remote
+**TRM Labs: Capture Manger, US National Security**
+https://weworkremotely.com/remote-jobs/trm-labs-capture-manger-us-national-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior Risk Analyst**
-https://jobicy.com/jobs/167427-senior-risk-analyst
+**Airbnb: Senior Staff Data Scientist - Community Engagement (Inference)**
+https://weworkremotely.com/remote-jobs/airbnb-senior-staff-data-scientist-community-engagement-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**Senior MLOps Engineer - Edge**
-https://jobicy.com/jobs/167194-senior-mlops-engineer-edge
+**Databricks: Solutions Architect - Strategic High Tech**
+https://weworkremotely.com/remote-jobs/databricks-solutions-architect-strategic-high-tech?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
 
-**Security Lead (Remote - Portugal)**
-https://jobicy.com/jobs/166983-security-lead-remote-portugal-2
+**Keeper Security: Sales Engineer, Managed Service Providers (MSP/MSSP)**
+https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Staff Data Scientist**
-https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690
+**Reddit: Senior Backend Engineer, Compliance Engineering**
+https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
 --- GO ---
 
-**Machinio: Sales Development Representative (fluent in German)**
-https://weworkremotely.com/remote-jobs/machinio-sales-development-representative-fluent-in-german
+**Account Director Dubai**
+https://jobicy.com/jobs/167552-account-director-dubai
 
-**Docker: Senior Security Engineer, Detection and Response**
-https://weworkremotely.com/remote-jobs/docker-senior-security-engineer-detection-and-response
+**TRM Labs: Director of Product, Onchain Compliance**
+https://weworkremotely.com/remote-jobs/trm-labs-director-of-product-onchain-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**ClickHouse: Langfuse - Product Designer**
-https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer
+**Deepwatch: Senior Product Marketing Consultant - MDR**
+https://weworkremotely.com/remote-jobs/deepwatch-senior-product-marketing-consultant-mdr?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
 
-**Ping Identity: Senior Site Reliability Engineer**
-https://weworkremotely.com/remote-jobs/ping-identity-senior-site-reliability-engineer
+**Glean: Forward Deployed Product Manager, Healthcare**
+https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- RUBY ON RAILS ---
 
-**Head of Legal & Compliance**
-https://jobicy.com/jobs/167449-head-of-legal-compliance
+**GitLab: Backend Engineer, Source Code: Repository Services (Ruby)**
+https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
-**Senior Technical Registry Officer**
-https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-senior-technical-registry-officer-geneva-141227
-
-**Samsara: Digital Customer Success Manager, AI & Automation**
-https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation
-
-**Coinbase: Payments Infrastructure Product Manager**
-https://weworkremotely.com/remote-jobs/coinbase-payments-infrastructure-product-manager
-
---- BANCOS DE DADOS (SQL / NOSQL) ---
-
-**Reddit: Senior Backend Engineer, Compliance Engineering**
-https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering
+**Meowtel: Community Specialist (Support & Social Media) - Remote **
+https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Global Key Accounts Director**
-https://jobicy.com/jobs/167445-global-key-accounts-director
+**Twilio: Principal Engineer, Cloud Security**
+https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT**
-https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085
+**Reddit: Senior Backend Engineer, IAM**
+https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Website Localization Tester (Tech Marketing) – Website UAT**
-https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748
+**Rubrik Job Board: Account Executive Transformation Specialist, GSO Product Enablement**
+https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-transformation-specialist-gso-product-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
 
-**Legal & Policy Reviewer – Website Localization | Multiple Languages**
-https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-reviewer-website-localization-multiple-languages-168663
+**Zscaler: Information Security Engineer**
+https://weworkremotely.com/remote-jobs/zscaler-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
