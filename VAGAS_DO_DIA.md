@@ -1,126 +1,120 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (07/12/2026)
+Segue nossa lista de vagas de hoje! (08/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Revenue Operations Manager**
-https://jobicy.com/jobs/167956-revenue-operations-manager-3
+**Senior Director, NAM Channels Sales**
+https://jobicy.com/jobs/168099-senior-director-nam-channels-sales
 
-**Trust Global Partnership Manager, UK**
-https://jobicy.com/jobs/167949-trust-global-partnership-manager-uk
+**Senior Account Executive, Public Charging**
+https://jobicy.com/jobs/168096-senior-account-executive-public-charging
 
-**Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA**
-https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea
+**Senior Account Executive - Northern California**
+https://jobicy.com/jobs/168093-senior-account-executive-northern-california
 
-**Intelligence and Threat Assessment Manager, EMEA**
-https://jobicy.com/jobs/167943-intelligence-and-threat-assessment-manager-emea
+**Metro Field Engineer**
+https://jobicy.com/jobs/168090-metro-field-engineer
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Senior Sales Development Representative - US (4 Day Week + Remote)**
-https://jobicy.com/jobs/167957-senior-sales-development-representative-us-4-day-week-remote
+**OKX: Assistant VIP Relationship Manager - Western Europe**
+https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager-western-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
-**Engineering Manager - Frontend (UK)**
-https://jobicy.com/jobs/167942-engineering-manager-frontend-uk
-
-**Founding Engineer @ AI Legal Tech (m/f/d)**
-https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121
-
-**Sezzle: Senior Software Engineer (Brazil)**
-https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+**&Open: Enterprise Account Manager - Remote US - San Francisco Bay/New York Area**
+https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Stripe: Partner Solutions Engineer, Ecosystem**
-https://weworkremotely.com/remote-jobs/stripe-partner-solutions-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**AI Native Website Developer & Designer**
+https://jobicy.com/jobs/168069-ai-native-website-developer-designer
 
-**Reddit: Senior Frontend Software Engineer, Consumer Engineering**
-https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+**Tether Operations Limited: Technical Product Manager, P2P Core (100% Remote)**
+https://weworkremotely.com/remote-jobs/tether-operations-limited-technical-product-manager-p2p-core-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Reddit: Senior Frontend Engineer, Ads Creative**
-https://weworkremotely.com/remote-jobs/reddit-senior-frontend-engineer-ads-creative?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+**Dropbox: Senior Developer Support Engineer, Object Storage**
+https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Keeper Security: Senior Frontend Software Engineer, Web Vault**
-https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+**Dropbox: Senior Developer Support Engineer, Object Storage**
+https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- JAVA / SPRING BOOT ---
 
-**Developer Evangelist**
-https://jobicy.com/jobs/167921-developer-evangelist
+**Staff Site Reliability Engineer, FinOps**
+https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops
 
-**Ping Identity: Technical Account Manager**
-https://weworkremotely.com/remote-jobs/ping-identity-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Affirm: Manager, Software Engineering (Code Standards)**
+https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Reddit: Senior Machine Learning Engineer**
-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**Datadog: Enterprise Sales Engineer - Benelux**
+https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-benelux?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Glean: Strategic Solutions Engineer, East**
+https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- C# / .NET ---
 
-**agiloft: Procurement Manager, Procurement Integrations**
-https://weworkremotely.com/remote-jobs/agiloft-procurement-manager-procurement-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Apryse: Videographer**
+https://weworkremotely.com/remote-jobs/apryse-videographer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
 
-**Pulse iD: Regional Marketing Communications Manager - APAC**
-https://weworkremotely.com/remote-jobs/pulse-id-regional-marketing-communications-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**TRM Labs: Senior Product Manager, Data Product & Integrations**
+https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Pulse iD: APAC Lead Generation Manager – E-commerce & Digital Platforms**
-https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Salesloft: Principal Revenue Enablement Manager**
+https://weworkremotely.com/remote-jobs/salesloft-principal-revenue-enablement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
 
-**Valsoft Corporation: Sales Development Representative**
-https://weworkremotely.com/remote-jobs/valsoft-corporation-sales-development-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**6sense: Staff Product Manager - Agentic Activation**
+https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior AI/ML Engineer**
-https://jobicy.com/jobs/167938-senior-ai-ml-engineer-2
+**Senior Data Analyst**
+https://jobicy.com/jobs/168064-senior-data-analyst-7
 
-**Machine Learning Engineer 4**
-https://jobicy.com/jobs/167936-machine-learning-engineer-4-2
+**Data Analyst**
+https://jobicy.com/jobs/168056-data-analyst-5
 
-**Machine Learning Engineer 2**
-https://jobicy.com/jobs/167933-machine-learning-engineer-2-2
-
-**Senior Security Engineer - Blue Team**
-https://jobicy.com/jobs/167909-senior-security-engineer-blue-team
+**Intermedia: Application Security Engineer**
+https://weworkremotely.com/remote-jobs/intermedia-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- GO ---
 
-**Director of Revenue Operations**
-https://jobicy.com/jobs/167958-director-of-revenue-operations
+**Client Service Manager**
+https://jobicy.com/jobs/168089-client-service-manager
 
-**Enterprise Account Director, New Business (API/CPaaS)-Tech/Digital Native/Gaming**
-https://jobicy.com/jobs/167954-enterprise-account-director-new-business-api-cpaas-tech-digital-native-gaming
+**Client Revenue Manager**
+https://jobicy.com/jobs/168074-client-revenue-manager-2
 
-**Enterprise Account Executive - Iberia**
-https://jobicy.com/jobs/167948-enterprise-account-executive-iberia-3
+**Senior SEO & GEO Strategist (Subject Matter Expert)**
+https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert
 
-**Enterprise Account Executive - Benelux**
-https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3
+**Enterprise KYB Manager**
+https://jobicy.com/jobs/168048-enterprise-kyb-manager
 
 --- RUBY ON RAILS ---
 
-**M-Files: BDR Manager**
-https://weworkremotely.com/remote-jobs/m-files-bdr-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Twilio: Senior HR Partner**
+https://weworkremotely.com/remote-jobs/twilio-senior-hr-partner?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
 
-**Lattice: Account Executive - Mid Market**
-https://weworkremotely.com/remote-jobs/lattice-account-executive-mid-market?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Twilio: Senior Financial Manager, Partnerships**
+https://weworkremotely.com/remote-jobs/twilio-senior-financial-manager-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
 
-**OKX: VIP Relationship Manager, Northeast Asia**
-https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+**Reddit: Senior Machine Learning Manager, Video Ranking**
+https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**OKX: Institution Growth & Business Management Manager**
-https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+**Affirm: Manager, Software Engineering (Capacity Modeling)**
+https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-capacity-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Threat Intelligence Analyst, Asset Tracer**
-https://jobicy.com/jobs/167906-threat-intelligence-analyst-asset-tracer
+**Sales Director/ Customer Executive - South East Asia**
+https://jobicy.com/jobs/168061-sales-director-customer-executive-south-east-asia
 
-**Medical Information Specialist III -**
-https://jobicy.com/jobs/167905-medical-information-specialist-iii
+**Director, Data Engineering**
+https://jobicy.com/jobs/168059-director-data-engineering
 
-**Scheduling Representative**
-https://jobicy.com/jobs/167903-scheduling-representative
+**Okta: Staff Site Reliability Engineer**
+https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Threat Intelligence Analyst, Money Laundering Networks**
-https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks
+**GitLab: Director, Ecosystem Operations**
+https://weworkremotely.com/remote-jobs/gitlab-director-ecosystem-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
 
