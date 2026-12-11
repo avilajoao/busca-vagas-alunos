@@ -1,136 +1,109 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (09/12/2026)
+Segue nossa lista de vagas de hoje! (11/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Senior Field Application Scientist**
-https://jobicy.com/jobs/168236-senior-field-application-scientist
+**Senior Sales Engineer, CEE**
+https://jobicy.com/jobs/168396-senior-sales-engineer-cee
 
-**Principal UX Designer**
-https://jobicy.com/jobs/168235-principal-ux-designer-2
+**Engineering Manager, Rewards**
+https://jobicy.com/jobs/168393-engineering-manager-rewards
 
-**Sales Manager, Genomic Tools & Applications, NorCal**
-https://jobicy.com/jobs/168227-sales-manager-genomic-tools-applications-norcal
+**Lifecycle Marketing Specialist**
+https://jobicy.com/jobs/168380-lifecycle-marketing-specialist
 
-**Lead UI Designer**
-https://jobicy.com/jobs/168226-lead-ui-designer
+**Senior Legal Counsel, Privacy**
+https://jobicy.com/jobs/168378-senior-legal-counsel-privacy
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Backend Developer (Lead/Senior) - Fullstack**
-https://jobicy.com/jobs/168198-backend-developer-lead-senior-fullstack
+**Senior AI Product Engineer**
+https://jobicy.com/jobs/168394-senior-ai-product-engineer
 
-**Lunavia: AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)**
-https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Assistant VIP Relationship Manager - Western Europe**
+https://jobicy.com/jobs/168389-assistant-vip-relationship-manager-western-europe
 
-**Lemon.io: Senior .NET Developer**
-https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**Senior Support Engineer**
+https://jobicy.com/jobs/168386-senior-support-engineer-5
 
-**Lemon.io: Senior React Full-stack Developer**
-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**Grafana Labs: AI Staff Application Security Engineer | Sweden | Remote**
+https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Senior Backend Software Engineer**
-https://jobicy.com/jobs/168222-senior-backend-software-engineer-3
+**ElevenLabs: Internal Developer Experience Engineer**
+https://weworkremotely.com/remote-jobs/elevenlabs-internal-developer-experience-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**Senior Software Engineer**
-https://jobicy.com/jobs/168215-senior-software-engineer-36
-
-**Elvoro: AI Creative Engineer (Social Media)**
-https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
-
-**Sanctuary Computer: Head of Technology**
-https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
-
---- VUE.JS / NUXT ---
-
-**Lemon.io: Senior Magento Developer**
-https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
-
-**Cambridge Information Group Inc: Front-End Developer**
-https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
-
---- JAVA / SPRING BOOT ---
-
-**Knack: Cloud Engineer**
-https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**MetaMask: Engineering Manager, Rewards**
-https://weworkremotely.com/remote-jobs/metamask-engineering-manager-rewards?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Grafana Labs: AI Staff Application Security Engineer | Spain | Remote**
+https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- C# / .NET ---
 
-**IT Support Specialist**
-https://jobicy.com/jobs/168228-it-support-specialist-4
+**Expensify: Customer Success Manager**
+https://weworkremotely.com/remote-jobs/expensify-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Noventra Group Europe: Paid Media Specialist**
-https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Toptal: Enterprise Sales Development Representative**
+https://weworkremotely.com/remote-jobs/toptal-enterprise-sales-development-representative?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
 
-**CVEDIA: Marketing Manager - Remote - Full Time**
-https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**A.Team: Senior Independent AI Engineer / Architect**
+https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**YNAB: Relentlessly Curious Legal Operations & Contracts Manager**
-https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
+**A.Team: Senior Independent Software Developer ($90-$170/hr)**
+https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Risk Analyst**
-https://jobicy.com/jobs/168218-risk-analyst-2
+**Cyber Incident Response Manager**
+https://jobicy.com/jobs/168395-cyber-incident-response-manager
 
-**Senior Staff Security Engineer**
-https://jobicy.com/jobs/168217-senior-staff-security-engineer
+**Niva - Head of Engineering**
+https://jobicy.com/jobs/168370-niva-head-of-engineering
 
-**Data Architect**
-https://jobicy.com/jobs/168200-data-architect-3
+**Senior Solutions Engineer EMEA, GraphAware**
+https://jobicy.com/jobs/168363-senior-solutions-engineer-emea-graphaware
 
-**Azure Data Engineering Tech Lead**
-https://jobicy.com/jobs/168197-azure-data-engineering-tech-lead
+**Fastly: Senior Site Reliability Engineer**
+https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- GO ---
 
-**Vice President, Marketing**
-https://jobicy.com/jobs/168188-vice-president-marketing
+**VP, Partner Ecosystem**
+https://jobicy.com/jobs/168385-vp-partner-ecosystem-2
 
-**Senior Account Executive, Enterprise**
-https://jobicy.com/jobs/168183-senior-account-executive-enterprise-5
+**Genomic Specialist**
+https://jobicy.com/jobs/168357-genomic-specialist
 
-**Grafana Labs: AI Staff Application Security Engineer | Ireland | Remote**
-https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Henry Schein One: Support Technician V**
+https://weworkremotely.com/remote-jobs/henry-schein-one-support-technician-v?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Grafana Labs: AI Staff Application Security Engineer | Germany | Remote**
-https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Grafana Labs: Senior Backend Engineer - Databases - Analytics | US | Remote**
+https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
 --- RUBY ON RAILS ---
 
-**OTC Trader, APAC**
-https://jobicy.com/jobs/168194-otc-trader-apac
+**Reddit: Senior Privacy Engineer, Compliance Engineering**
+https://weworkremotely.com/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**OTC Trader**
-https://jobicy.com/jobs/168192-otc-trader
+**Ping Identity: Executive Assistant**
+https://weworkremotely.com/remote-jobs/ping-identity-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**C4Media Inc.: Digital Marketing Specialist**
-https://weworkremotely.com/remote-jobs/c4media-inc-digital-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Bybit: Senior Creative Specialist**
+https://weworkremotely.com/remote-jobs/bybit-senior-creative-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
-**Forward Push Law Firm Marketing: Video Editor (Full Time, Remote)**
-https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
-
---- BANCOS DE DADOS (SQL / NOSQL) ---
-
-**Affirm: Manager, Software Engineering (Marketplace Performance)**
-https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Twilio: Senior Manager, Customer Success**
+https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Counsel, Commercial & Government Contracts**
-https://jobicy.com/jobs/168233-senior-counsel-commercial-government-contracts
+**Senior Sales Engineer - Majors**
+https://jobicy.com/jobs/168390-senior-sales-engineer-majors-2
 
-**VP Strategic Partners & Alliances**
-https://jobicy.com/jobs/168231-vp-strategic-partners-alliances
+**Senior Global Human Resources Specialist - UK**
+https://jobicy.com/jobs/168388-senior-global-human-resources-specialist-uk
 
-**VIP Account Manager, Pennsylvania (Casino)**
-https://jobicy.com/jobs/168225-vip-account-manager-pennsylvania-casino
+**Sr. Accountant**
+https://jobicy.com/jobs/168383-sr-accountant
 
-**VIP Account Manager, Colorado (Sportsbook)**
-https://jobicy.com/jobs/168221-vip-account-manager-colorado-sportsbook
+**Product Manager, Payment Messaging**
+https://jobicy.com/jobs/168376-product-manager-payment-messaging
 
