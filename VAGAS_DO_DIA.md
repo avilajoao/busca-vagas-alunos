@@ -1,108 +1,114 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (12/12/2026)
+Segue nossa lista de vagas de hoje! (13/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Business Development Representative - Nordics**
-https://jobicy.com/jobs/168524-business-development-representative-nordics-3
+**Engineering Manager/Network Team Lead**
+https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3
 
-**Senior Manager, Demand Generation**
-https://jobicy.com/jobs/168505-senior-manager-demand-generation
+**Data Center Design Lead, EMEA**
+https://jobicy.com/jobs/168703-data-center-design-lead-emea
 
-**Senior Manager, Content & Brand**
-https://jobicy.com/jobs/168500-senior-manager-content-brand
+**Business Development Representative I (m/f/d)**
+https://jobicy.com/jobs/168700-business-development-representative-i-m-f-d-2
 
-**SEO & AI Search Specialist**
-https://jobicy.com/jobs/168487-seo-ai-search-specialist
+**Data Center Design Lead, APAC**
+https://jobicy.com/jobs/168698-data-center-design-lead-apac
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Senior Software Engineer, Internal Tools & AI Automation**
-https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation
+**Marketing Specialist - Amazon US**
+https://jobicy.com/jobs/168647-marketing-specialist-amazon-us
 
-**Software Engineer**
-https://jobicy.com/jobs/168504-software-engineer-19
-
-**Grafana Labs: AI Staff Application Security Engineer | UK | Remote**
-https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Full Stack Developer - Java & React (f/m/d)**
+https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Internal Developer Experience Engineer**
-https://jobicy.com/jobs/168493-internal-developer-experience-engineer
+**Test Automation Engineer**
+https://jobicy.com/jobs/168619-test-automation-engineer
 
-**Okta: Senior Software Engineer, Core Service Interfaces**
-https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+**Okta: Staff Software Engineer (TS/SCI)**
+https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+
+--- JAVA / SPRING BOOT ---
+
+**Solutions Engineer - Australia**
+https://jobicy.com/jobs/168641-solutions-engineer-australia
+
+**Ping Identity: Staff Software Quality Engineer**
+https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Reddit: Senior Software Engineer, Ads**
+https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- C# / .NET ---
 
-**People Systems & Payroll Analyst**
-https://jobicy.com/jobs/168499-people-systems-payroll-analyst
+**Samsara: Enterprise Customer Success Manager**
+https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Ellipsis®: Strategy Lead (market-leading GEO / SEO agency)**
-https://weworkremotely.com/remote-jobs/ellipsis-strategy-lead-market-leading-geo-seo-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**Samsara: Enterprise Customer Success Manager**
+https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Tailscale: Head of Communications**
-https://weworkremotely.com/remote-jobs/tailscale-head-of-communications?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
+**CircleCI: Technical Success Manager, Growth**
+https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**TRM Labs: Senior / Staff Threat Intelligence Analyst, Hacks**
-https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
+**Stripe: People Systems Recruiting Administrator**
+https://weworkremotely.com/remote-jobs/stripe-people-systems-recruiting-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications**
-https://jobicy.com/jobs/168471-senior-staff-research-scientist-quantum-algorithms-fault-tolerant-applications
+**Actuary, UK**
+https://jobicy.com/jobs/168702-actuary-uk-7
 
-**Reddit: Senior Product Security Engineer**
-https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Actuarial Associate, UK**
+https://jobicy.com/jobs/168697-actuarial-associate-uk-8
+
+**Senior Manager, Subscription Analytics**
+https://jobicy.com/jobs/168664-senior-manager-subscription-analytics
+
+**Senior AWS Data Engineer - freelance**
+https://jobicy.com/jobs/168616-senior-aws-data-engineer-freelance
 
 --- GO ---
 
-**Director of Self Serve**
-https://jobicy.com/jobs/168526-director-of-self-serve-2
+**Account Executive - Public Sector Germany - Police (Polizei)**
+https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-police-polizei-155042
 
-**Customer Success Manager, Public Sector (German Speaking)**
-https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking
+**Account Executive - Public Sector Germany - Defense (Bundeswehr)**
+https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-defense-bundeswehr-149788
 
-**Customer Success Manager, Elai Contractor (Central/Eastern Europe)**
-https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe
+**Mid-Market Account Executive UK&I**
+https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-mid-market-account-executive-uki-308330
 
-**Customer Incident Response Manager**
-https://jobicy.com/jobs/168492-customer-incident-response-manager
+**Dropbox: Principal Product Manager, Tigris Agent Cloud**
+https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- RUBY ON RAILS ---
 
-**Coinbase: Screening Manager**
-https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+**Lattice: Staff AI Product Manager**
+https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Coinbase: Sales Enablement Manager**
-https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Databricks: Lakebase Associate Director, Public Sector**
+https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
-**Bybit: Lifecycle CRM Lead EU**
-https://weworkremotely.com/remote-jobs/bybit-lifecycle-crm-lead-eu?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+**Zip: Senior Solution Engineer (Pre-Sales)**
+https://weworkremotely.com/remote-jobs/zip-senior-solution-engineer-pre-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Reddit: Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)**
-https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
-
---- BANCOS DE DADOS (SQL / NOSQL) ---
-
-**Growth Manager, GEO / AEO**
-https://jobicy.com/jobs/168506-growth-manager-geo-aeo
-
-**Legal Operations Specialist**
-https://jobicy.com/jobs/168503-legal-operations-specialist
+**ClickHouse: Product Manager, Growth**
+https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Security Operations Analyst**
-https://jobicy.com/jobs/168525-security-operations-analyst-3
+**Principal Engineer, Stack**
+https://jobicy.com/jobs/168665-principal-engineer-stack
 
-**Enterprise Account Executive - Healthcare Payers**
-https://jobicy.com/jobs/168517-enterprise-account-executive-healthcare-payers-2
+**Director, Digital Analytics, Experimentation, & Automation**
+https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation
 
-**Enterprise Account Executive - DoD/DoW**
-https://jobicy.com/jobs/168514-enterprise-account-executive-dod-dow-2
+**Director of Technology, Ad Tech**
+https://jobicy.com/jobs/168633-director-of-technology-ad-tech
 
-**Senior Director, Emergency Cash Fundraising and GTM**
-https://jobicy.com/jobs/168498-senior-director-emergency-cash-fundraising-and-gtm
+**Senior Manager, Customer Success**
+https://jobicy.com/jobs/168630-senior-manager-customer-success-4
 
