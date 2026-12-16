@@ -1,108 +1,94 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (15/12/2026)
+Segue nossa lista de vagas de hoje! (16/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Enterprise Account Executive, Acquisition | New York | Remote**
-https://jobicy.com/jobs/169064-enterprise-account-executive-acquisition-new-york-remote
+**Senior PR Manager, Europe (m/w/d)**
+https://jobicy.com/jobs/169235-senior-pr-manager-europe-m-w-d
 
-**Engineering Manager - Grafana Infrastructure | USA | Remote**
-https://jobicy.com/jobs/169060-engineering-manager-grafana-infrastructure-usa-remote
+**Senior PR Manager, Europe**
+https://jobicy.com/jobs/169233-senior-pr-manager-europe
 
-**Engineering Manager - Grafana Infrastructure | Canada | Remote**
-https://jobicy.com/jobs/169057-engineering-manager-grafana-infrastructure-canada-remote
+**Legal Counsel- (German-Speaking)**
+https://jobicy.com/jobs/169224-legal-counsel-german-speaking-2
 
-**Senior Project Manager - Zscaler Academy**
-https://jobicy.com/jobs/169046-senior-project-manager-zscaler-academy
+**Director Partnerships, Europe**
+https://jobicy.com/jobs/169219-director-partnerships-europe
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Frontend Software Engineer**
-https://jobicy.com/jobs/169047-frontend-software-engineer-3
+**The Mobile First Company - Senior/Staff Mobile Engineer**
+https://jobicy.com/jobs/169213-the-mobile-first-company-senior-staff-mobile-engineer
 
-**Wallet Operations Specialist (LATAM Remote)**
-https://jobicy.com/jobs/169042-wallet-operations-specialist-latam-remote
-
-**Principal Cloud Software Architect**
-https://jobicy.com/jobs/168979-principal-cloud-software-architect-2
+**Senior Serverless Architect (AWS)**
+https://jobicy.com/jobs/169183-senior-serverless-architect-aws
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Niva - Software Engineer**
-https://jobicy.com/jobs/169050-niva-software-engineer
+**Fuse - AI Engineer, People Operations**
+https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations
 
-**Techical Support Engineer**
-https://jobicy.com/jobs/169038-techical-support-engineer
-
---- JAVA / SPRING BOOT ---
-
-**Backend (Java) Engineer - 1 Year Contract (Fully Remote)**
-https://jobicy.com/jobs/168984-backend-java-engineer-1-year-contract-fully-remote
+**Fuse - Forward Deployed Engineer, Business Optimization**
+https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization
 
 --- C# / .NET ---
 
-**TRM Labs: Enterprise Security Engineer**
-https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**C4Media Inc.: Enterprise Account Executive**
+https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
 
-**Vultr: Senior Network Engineer - Peering & Interconnection**
-https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**SGS: Global Digital Learning Experience Designer**
+https://weworkremotely.com/remote-jobs/sgs-global-digital-learning-experience-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**Salesforce: Customer Success Manager - Digital- BRASILIA**
-https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**CrossFit: Director, Product & Design**
+https://weworkremotely.com/remote-jobs/crossfit-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**SailPoint: Senior Accountant**
-https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**InfoCision Management Corporation: Work at Home Call Center Representative (Alabama Only)**
+https://weworkremotely.com/remote-jobs/infocision-management-corporation-work-at-home-call-center-representative-alabama-only?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior Risk Strategist, Market Manipulation (Trading Risk)**
-https://jobicy.com/jobs/169031-senior-risk-strategist-market-manipulation-trading-risk
+**Site Reliability Engineer (f/m/d)**
+https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2
 
-**Macro Research Analyst**
-https://jobicy.com/jobs/169015-macro-research-analyst
+**Senior Solutions Engineer EMEA, GraphAware**
+https://jobicy.com/jobs/169200-senior-solutions-engineer-emea-graphaware-2
 
-**Senior Credit Analyst, Credit Decisioning Platform**
-https://jobicy.com/jobs/168987-senior-credit-analyst-credit-decisioning-platform
+**Sr Analyst, AI Analytics**
+https://jobicy.com/jobs/169192-sr-analyst-ai-analytics
 
-**Senior Revenue Forecasting & Operations Business Partner**
-https://jobicy.com/jobs/168983-senior-revenue-forecasting-operations-business-partner-2
+**Operations Planner, Demand Planning**
+https://jobicy.com/jobs/169185-operations-planner-demand-planning
 
 --- GO ---
 
-**Cloud Alliance Manager (Remote: US East Coast)**
-https://jobicy.com/jobs/169066-cloud-alliance-manager-remote-us-east-coast
+**Senior Engineering Manager – Payments (100% Remote within Spain)**
+https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain
 
-**Alliances Sales Director - GSI**
-https://jobicy.com/jobs/169062-alliances-sales-director-gsi
+**Senior Marketing Manager, Japan**
+https://jobicy.com/jobs/169228-senior-marketing-manager-japan
 
-**Procurement Specialist**
-https://jobicy.com/jobs/168978-procurement-specialist-3
+**Senior Engineering Manager – Payments (100% Remote within Poland)**
+https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland
+
+**Procurement Ops Manager**
+https://jobicy.com/jobs/169222-procurement-ops-manager
 
 --- RUBY ON RAILS ---
 
-**Senior Security Architect**
-https://jobicy.com/jobs/169033-senior-security-architect
-
-**Senior Sanctions Operations Analyst (1 year contract)**
-https://jobicy.com/jobs/169032-senior-sanctions-operations-analyst-1-year-contract
-
-**Human Resources Generalist**
-https://jobicy.com/jobs/168974-human-resources-generalist-2
-
-**Thomson Reuters: AI Technical Escalation Manager**
-https://weworkremotely.com/remote-jobs/thomson-reuters-ai-technical-escalation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**JetBrains: Technical Program Manager - Business Systems**
+https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**MLRO - ADGM**
-https://jobicy.com/jobs/169016-mlro-adgm
+**Quality Analyst -**
+https://jobicy.com/jobs/169221-quality-analyst
 
-**General Manager, Ukraine**
-https://jobicy.com/jobs/169005-general-manager-ukraine
+**Sr. Enterprise Account Executive**
+https://jobicy.com/jobs/169214-sr-enterprise-account-executive-2
 
-**Binance Accelerator Program - Social & Content**
-https://jobicy.com/jobs/168994-binance-accelerator-program-social-content
+**Customer Service Operations Analyst**
+https://jobicy.com/jobs/169212-customer-service-operations-analyst
 
-**Marketing MTPE Linguist (Payments & Fintech) – Offers & Promotions - Georgian (ka-GE) · Russian for Kazakhstan (ru-KZ) · Kazakh (kk-KZ) · Montenegrin (cnr)**
-https://www.arbeitnow.com/jobs/companies/lilt-production/remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409
+**Medical Information Specialist - Team Lead (Licensed) -**
+https://jobicy.com/jobs/169210-medical-information-specialist-team-lead-licensed
 
