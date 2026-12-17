@@ -1,84 +1,90 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (16/12/2026)
+Segue nossa lista de vagas de hoje! (17/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Director, Public Sector – UK&I**
-https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-director-public-sector-uki-86188
+**Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer**
+https://jobicy.com/jobs/169604-bellatrix-spanish-portuguese-br-lyric-translation-reviewer
 
-**Thomson Reuters: Customer Success Manager Remote (NY, IN, OH) - Direct Tax**
-https://weworkremotely.com/remote-jobs/thomson-reuters-customer-success-manager-remote-ny-in-oh-direct-tax?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**Web Automation Test Engineer**
+https://jobicy.com/jobs/169603-web-automation-test-engineer-3
 
-**Thomson Reuters: Manager, Customer Success Managers**
-https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**Principal DevOps Engineer**
+https://jobicy.com/jobs/169601-principal-devops-engineer-3
 
-**Syneos Health: SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language**
-https://weworkremotely.com/remote-jobs/syneos-health-ssu-regulatory-coordinator-contract-management-assistant-italian-czech-or-hungarian-language?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**Strategic Channel Manager | Asia Coverage | Singapore Based**
+https://jobicy.com/jobs/169596-strategic-channel-manager-asia-coverage-singapore-based
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Full-Stack Engineer - Poland**
-https://jobicy.com/jobs/169478-full-stack-engineer-poland
+**Technical Project Manager**
+https://jobicy.com/jobs/169605-technical-project-manager-5
 
-**Full-Stack Engineer (Front-End Leaning) - Poland**
-https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland
+**QA Engineer**
+https://jobicy.com/jobs/169599-qa-engineer-7
 
-**M3USA: Software Engineer (Remote)**
-https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**Sales Development Representative | UK | Remote**
+https://jobicy.com/jobs/169587-sales-development-representative-uk-remote
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Full-Stack Engineer (Frontend Leaning) - ElevenAI**
-https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai
-
-**TRM Labs: GTM AI Systems, Revenue Ops**
-https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**GTM AI Systems, Revenue Ops**
+https://jobicy.com/jobs/169602-gtm-ai-systems-revenue-ops
 
 --- JAVA / SPRING BOOT ---
 
-**Senior Java Engineer (AWS & Microservices)**
-https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices
+**Technical Account Manager- DACH**
+https://www.arbeitnow.com/jobs/companies/camunda/remote-technical-account-manager-dach-270537
+
+--- C# / .NET ---
+
+**Syneos Health: Global Feasibility Lead, based in Serbia**
+https://weworkremotely.com/remote-jobs/syneos-health-global-feasibility-lead-based-in-serbia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+
+**Red Hat: Strategic Accounts Manager - UK Defence Primes**
+https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Lyra Health: Data Integration Senior Associate**
+https://weworkremotely.com/remote-jobs/lyra-health-data-integration-senior-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**NielsenIQ: Campaign Planning Manager**
+https://weworkremotely.com/remote-jobs/nielseniq-campaign-planning-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Full-Stack Engineer (Backend Leaning) - Poland**
-https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland
+**Senior IT Infrastructure Architect**
+https://jobicy.com/jobs/169628-senior-it-infrastructure-architect
 
-**AWS Cloud Engineer**
-https://jobicy.com/jobs/169455-aws-cloud-engineer
+**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote**
+https://jobicy.com/jobs/169594-staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-remote
 
-**Data & ML Engineer – Music Data Infrastructure & Intelligence**
-https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336
+**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote**
+https://jobicy.com/jobs/169592-staff-machine-learning-engineer-ai-models-grafana-ai-ml-sweden-remote
+
+**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote**
+https://jobicy.com/jobs/169590-staff-machine-learning-engineer-ai-models-grafana-ai-ml-spain-remote
 
 --- GO ---
 
-**Platform Engineering Lead [gn] – Data Intelligence Platform**
-https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform
+**Account Executive, Commercial ( West)**
+https://jobicy.com/jobs/169619-account-executive-commercial-west-3
 
-**Technical Solutions Consultant (x/f/m)**
-https://jobicy.com/jobs/169454-technical-solutions-consultant-x-f-m
+**Korean to Spanish (Mexico) Lyrics Evaluator/Annotator**
+https://jobicy.com/jobs/169607-korean-to-spanish-mexico-lyrics-evaluator-annotator
 
---- RUBY ON RAILS ---
+**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote**
+https://jobicy.com/jobs/169589-staff-machine-learning-engineer-ai-models-grafana-ai-ml-ireland-remote
 
-**Deal Operations Support**
-https://jobicy.com/jobs/169450-deal-operations-support
+**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote**
+https://jobicy.com/jobs/169588-staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote
 
 --- BANCOS DE DADOS (SQL / NOSQL) ---
 
-**Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo**
-https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo
+**Account Executive, LATAM ( English and Portuguese/Spanish speaking)**
+https://jobicy.com/jobs/169621-account-executive-latam-english-and-portuguese-spanish-speaking
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Site Reliability Engineer**
-https://jobicy.com/jobs/169480-site-reliability-engineer-8
-
-**Affiliate Manager (Remote - Estonia)**
-https://jobicy.com/jobs/169479-affiliate-manager-remote-estonia-2
-
-**Affiliate Manager (Remote - Ukraine)**
-https://jobicy.com/jobs/169477-affiliate-manager-remote-ukraine-2
-
-**Affiliate Manager (Remote - Italy)**
-https://jobicy.com/jobs/169474-affiliate-manager-remote-italy-2
+**Sales Engineer (DACH Region)**
+https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925
 
