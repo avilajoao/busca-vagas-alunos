@@ -1,90 +1,52 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (17/12/2026)
+Segue nossa lista de vagas de hoje! (18/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer**
-https://jobicy.com/jobs/169604-bellatrix-spanish-portuguese-br-lyric-translation-reviewer
+**Business Operations Director**
+https://jobicy.com/jobs/169784-business-operations-director-2
 
-**Web Automation Test Engineer**
-https://jobicy.com/jobs/169603-web-automation-test-engineer-3
+**Field and Partner Marketing Lead, AMER**
+https://jobicy.com/jobs/169765-field-and-partner-marketing-lead-amer
 
-**Principal DevOps Engineer**
-https://jobicy.com/jobs/169601-principal-devops-engineer-3
+**Forward Deployed Product Designer**
+https://jobicy.com/jobs/169764-forward-deployed-product-designer
 
-**Strategic Channel Manager | Asia Coverage | Singapore Based**
-https://jobicy.com/jobs/169596-strategic-channel-manager-asia-coverage-singapore-based
+**Recruiter, Sales (EMEA) - German Speaking**
+https://jobicy.com/jobs/169738-recruiter-sales-emea-german-speaking
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Technical Project Manager**
-https://jobicy.com/jobs/169605-technical-project-manager-5
-
-**QA Engineer**
-https://jobicy.com/jobs/169599-qa-engineer-7
-
-**Sales Development Representative | UK | Remote**
-https://jobicy.com/jobs/169587-sales-development-representative-uk-remote
-
---- TYPESCRIPT / JAVASCRIPT ---
-
-**GTM AI Systems, Revenue Ops**
-https://jobicy.com/jobs/169602-gtm-ai-systems-revenue-ops
-
---- JAVA / SPRING BOOT ---
-
-**Technical Account Manager- DACH**
-https://www.arbeitnow.com/jobs/companies/camunda/remote-technical-account-manager-dach-270537
+**Product Engineer (Web)**
+https://www.arbeitnow.fr/jobs/companies/searoutes/remote-product-engineer-web-france-296097
 
 --- C# / .NET ---
 
-**Syneos Health: Global Feasibility Lead, based in Serbia**
-https://weworkremotely.com/remote-jobs/syneos-health-global-feasibility-lead-based-in-serbia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**garden3d: Head of Marketing & Communications**
+https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
 
-**Red Hat: Strategic Accounts Manager - UK Defence Primes**
-https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Vultr: Senior Compliance Analyst**
+https://weworkremotely.com/remote-jobs/vultr-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-**Lyra Health: Data Integration Senior Associate**
-https://weworkremotely.com/remote-jobs/lyra-health-data-integration-senior-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**NielsenIQ: Campaign Planning Manager**
-https://weworkremotely.com/remote-jobs/nielseniq-campaign-planning-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**ClickHouse: Solutions Architect - France**
+https://weworkremotely.com/remote-jobs/clickhouse-solutions-architect-france?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior IT Infrastructure Architect**
-https://jobicy.com/jobs/169628-senior-it-infrastructure-architect
-
-**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote**
-https://jobicy.com/jobs/169594-staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-remote
-
-**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote**
-https://jobicy.com/jobs/169592-staff-machine-learning-engineer-ai-models-grafana-ai-ml-sweden-remote
-
-**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote**
-https://jobicy.com/jobs/169590-staff-machine-learning-engineer-ai-models-grafana-ai-ml-spain-remote
+**Machine Learning Engineer (m/f/d)**
+https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829
 
 --- GO ---
 
-**Account Executive, Commercial ( West)**
-https://jobicy.com/jobs/169619-account-executive-commercial-west-3
+**Sales Team Lead (San Francisco)**
+https://jobicy.com/jobs/169782-sales-team-lead-san-francisco
 
-**Korean to Spanish (Mexico) Lyrics Evaluator/Annotator**
-https://jobicy.com/jobs/169607-korean-to-spanish-mexico-lyrics-evaluator-annotator
+**Sales Team Lead (New York)**
+https://jobicy.com/jobs/169775-sales-team-lead-new-york
 
-**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote**
-https://jobicy.com/jobs/169589-staff-machine-learning-engineer-ai-models-grafana-ai-ml-ireland-remote
+**Global Account Manager**
+https://jobicy.com/jobs/169758-global-account-manager-2
 
-**Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote**
-https://jobicy.com/jobs/169588-staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote
-
---- BANCOS DE DADOS (SQL / NOSQL) ---
-
-**Account Executive, LATAM ( English and Portuguese/Spanish speaking)**
-https://jobicy.com/jobs/169621-account-executive-latam-english-and-portuguese-spanish-speaking
-
---- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
-
-**Sales Engineer (DACH Region)**
-https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925
+**Business Development Representative, Japan**
+https://jobicy.com/jobs/169735-business-development-representative-japan-2
 
