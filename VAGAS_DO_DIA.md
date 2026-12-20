@@ -1,96 +1,85 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (19/12/2026)
+Segue nossa lista de vagas de hoje! (20/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Enterprise Sales Engineer - Central**
-https://jobicy.com/jobs/169998-enterprise-sales-engineer-central
+**Senior Data Scientist / ML Engineer**
+https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer
 
-**Enterprise Business Development Representative, West**
-https://jobicy.com/jobs/169995-enterprise-business-development-representative-west
+**Senior Accounting Specialist, Onboarding**
+https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding
 
-**Enterprise Business Development Representative - Canada**
-https://jobicy.com/jobs/169993-enterprise-business-development-representative-canada
+**Manager, HRBP**
+https://jobicy.com/jobs/170164-manager-hrbp
 
-**Enterprise Account Executive - TOLA**
-https://jobicy.com/jobs/169989-enterprise-account-executive-tola-3
-
---- REACT / NEXT.JS / REACT NATIVE ---
-
-**Lifecycle Marketing Manager, Expansion**
-https://jobicy.com/jobs/169997-lifecycle-marketing-manager-expansion
-
-**Enterprise Collections Manager**
-https://jobicy.com/jobs/169975-enterprise-collections-manager
+**Strategic Account Executive**
+https://jobicy.com/jobs/170161-strategic-account-executive-24
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**IAM Engineer**
-https://jobicy.com/jobs/169944-iam-engineer
+**Senior Software Engineer, Full-Stack**
+https://jobicy.com/jobs/170174-senior-software-engineer-full-stack-4
+
+**Staff Security Engineer, AppSec**
+https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477
 
 --- JAVA / SPRING BOOT ---
 
-**QA Automation Engineer (Backend)**
-https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912
+**Software Engineer Supernetwork**
+https://jobicy.com/jobs/170153-software-engineer-supernetwork
+
+**Software Engineer (L2) Supernetwork**
+https://jobicy.com/jobs/170137-software-engineer-l2-supernetwork-2
 
 --- C# / .NET ---
 
-**CrowdStrike: Director, Corporate Development: M&A Integration & Operations (Remote)**
-https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**EVERSANA: VP, Product Design – AI Agency**
-https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
-
-**Docker: Director, Trust & Safety**
-https://weworkremotely.com/remote-jobs/docker-director-trust-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**EverAI: LLM Engineer — Post-Training (Remote - Turkey)**
-https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**ClickHouse: Cloud QA Engineer**
+https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Staff/Senior Data Engineer**
-https://jobicy.com/jobs/169992-staff-senior-data-engineer
+**Actuary, UK**
+https://jobicy.com/jobs/170156-actuary-uk-8
 
-**Enterprise Solutions Engineer - Retail Tech**
-https://jobicy.com/jobs/169982-enterprise-solutions-engineer-retail-tech
+**Full-Stack Engineer (Backend Leaning) - Payments Engineering**
+https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2
 
-**Data Scientist, Corporate**
-https://jobicy.com/jobs/169939-data-scientist-corporate-2
+**Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE**
+https://jobicy.com/jobs/170147-sr-specialist-solutions-architect-data-engineering-warehousing-uae
 
-**Machine Learning Engineer: Ranking & Personalization**
-https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238
+**Product Data Scientist - New York**
+https://jobicy.com/jobs/170146-product-data-scientist-new-york
 
 --- GO ---
 
-**Senior Director, Product, Ads**
-https://jobicy.com/jobs/169994-senior-director-product-ads
+**Product Marketing - Agents**
+https://jobicy.com/jobs/170165-product-marketing-agents-3
 
-**Enterprise Account Executive - Benelux**
-https://jobicy.com/jobs/169984-enterprise-account-executive-benelux-4
+**Account Manager, EMEA Channel - ShareGate**
+https://jobicy.com/jobs/170143-account-manager-emea-channel-sharegate
 
-**Senior Account Executive, Commercial Accounts**
-https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623
+**Lead Solutions Engineer**
+https://jobicy.com/jobs/170136-lead-solutions-engineer-4
 
-**Equinix: Principal Engineer, Product Software**
-https://weworkremotely.com/remote-jobs/equinix-principal-engineer-product-software?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Full-Stack Engineer (Backend Leaning) - Platform Engineering**
+https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2
 
 --- RUBY ON RAILS ---
 
-**Senior Firmware Engineer II (AI Native)**
-https://jobicy.com/jobs/169996-senior-firmware-engineer-ii-ai-native
-
-**Adversary Emulation Manager**
-https://jobicy.com/jobs/169966-adversary-emulation-manager
+**Principal Software Architect**
+https://jobicy.com/jobs/170135-principal-software-architect-3
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Commercial Sales Engineer- East**
-https://jobicy.com/jobs/169978-commercial-sales-engineer-east
+**Product Support Engineer - UK Remote**
+https://jobicy.com/jobs/170152-product-support-engineer-uk-remote
 
-**Global Scientific Director - Liver Disease**
-https://jobicy.com/jobs/169955-global-scientific-director-liver-disease
+**Account Director, Central and Eastern Europe / Ukraine**
+https://jobicy.com/jobs/170141-account-director-central-and-eastern-europe-ukraine
 
-**Privacy Analyst**
-https://jobicy.com/jobs/169949-privacy-analyst-2
+**Field Application Engineer - UK Remote**
+https://jobicy.com/jobs/170132-field-application-engineer-uk-remote
+
+**Staff Security Engineer, Agentic**
+https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398
 
