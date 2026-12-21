@@ -1,85 +1,111 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (20/12/2026)
+Segue nossa lista de vagas de hoje! (21/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Senior Data Scientist / ML Engineer**
-https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer
+**Staff Software Engineer - M365**
+https://jobicy.com/jobs/170286-staff-software-engineer-m365
 
-**Senior Accounting Specialist, Onboarding**
-https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding
+**Senior Security Engineer - AppSec**
+https://jobicy.com/jobs/170285-senior-security-engineer-appsec
 
-**Manager, HRBP**
-https://jobicy.com/jobs/170164-manager-hrbp
+**Director, ISV Partnerships**
+https://jobicy.com/jobs/170282-director-isv-partnerships
 
-**Strategic Account Executive**
-https://jobicy.com/jobs/170161-strategic-account-executive-24
+**Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote**
+https://jobicy.com/jobs/170277-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-2
+
+--- REACT / NEXT.JS / REACT NATIVE ---
+
+**garden3d: Motion Designer**
+https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Senior Software Engineer, Full-Stack**
-https://jobicy.com/jobs/170174-senior-software-engineer-full-stack-4
+**Senior Security Engineer**
+https://jobicy.com/jobs/170289-senior-security-engineer-8
 
-**Staff Security Engineer, AppSec**
-https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477
+**SGS: Quality Engineering Lead**
+https://weworkremotely.com/remote-jobs/sgs-quality-engineering-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+**Zoom: Staff Product Security Engineer**
+https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- JAVA / SPRING BOOT ---
 
-**Software Engineer Supernetwork**
-https://jobicy.com/jobs/170153-software-engineer-supernetwork
+**Principal Software Engineer, Data Lakes**
+https://jobicy.com/jobs/170261-principal-software-engineer-data-lakes-3
 
-**Software Engineer (L2) Supernetwork**
-https://jobicy.com/jobs/170137-software-engineer-l2-supernetwork-2
+**Unisys: Cloud Architect**
+https://weworkremotely.com/remote-jobs/unisys-cloud-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- C# / .NET ---
 
-**ClickHouse: Cloud QA Engineer**
-https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**agiloft: Staff DevOps Engineer**
+https://weworkremotely.com/remote-jobs/agiloft-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+
+**HighLevel: Sr. Litigation & IP Counsel**
+https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+**Rackspace: Network Security Architect - IN**
+https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+
+**Red Hat: Site Reliability Engineer**
+https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Actuary, UK**
-https://jobicy.com/jobs/170156-actuary-uk-8
+**LLM Engineer — Post-Training (Remote - Turkey)**
+https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey
 
-**Full-Stack Engineer (Backend Leaning) - Payments Engineering**
-https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2
+**LLM Engineer — Post-Training (Remote - Serbia)**
+https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia
 
-**Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE**
-https://jobicy.com/jobs/170147-sr-specialist-solutions-architect-data-engineering-warehousing-uae
+**LLM Engineer — Post-Training (Remote - Ireland)**
+https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland
 
-**Product Data Scientist - New York**
-https://jobicy.com/jobs/170146-product-data-scientist-new-york
+**LLM Engineer — Post-Training (Remote - Czech Republic)**
+https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic
 
 --- GO ---
 
-**Product Marketing - Agents**
-https://jobicy.com/jobs/170165-product-marketing-agents-3
+**English to Swedish Multimedia Content Reviewer (Apps & Games SME)**
+https://jobicy.com/jobs/170279-english-to-swedish-multimedia-content-reviewer-apps-games-sme
 
-**Account Manager, EMEA Channel - ShareGate**
-https://jobicy.com/jobs/170143-account-manager-emea-channel-sharegate
+**Staff AI Engineer, Grafana AI/ML | Sweden | Remote**
+https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2
 
-**Lead Solutions Engineer**
-https://jobicy.com/jobs/170136-lead-solutions-engineer-4
+**Staff AI Engineer, Grafana AI/ML | Spain | Remote**
+https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2
 
-**Full-Stack Engineer (Backend Leaning) - Platform Engineering**
-https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2
+**Staff AI Engineer, Grafana AI/ML | Ireland | Remote**
+https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2
 
 --- RUBY ON RAILS ---
 
-**Principal Software Architect**
-https://jobicy.com/jobs/170135-principal-software-architect-3
+**Program Coordinator**
+https://jobicy.com/jobs/170291-program-coordinator
+
+**Software Engineer - Wallets**
+https://jobicy.com/jobs/170281-software-engineer-wallets
+
+**Thomson Reuters: Senior AI Solutions Architect - Noetica**
+https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+
+**Unisys: Senior Delivery Manager - Cloud and Infra Managed Services Operations**
+https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Product Support Engineer - UK Remote**
-https://jobicy.com/jobs/170152-product-support-engineer-uk-remote
+**Senior Product Designer**
+https://jobicy.com/jobs/170298-senior-product-designer-26
 
-**Account Director, Central and Eastern Europe / Ukraine**
-https://jobicy.com/jobs/170141-account-director-central-and-eastern-europe-ukraine
+**Staff AI Engineer, Grafana AI/ML | Germany | Remote**
+https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2
 
-**Field Application Engineer - UK Remote**
-https://jobicy.com/jobs/170132-field-application-engineer-uk-remote
+**Senior Observability Architect | UK | Remote**
+https://jobicy.com/jobs/170267-senior-observability-architect-uk-remote
 
-**Staff Security Engineer, Agentic**
-https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398
+**Senior Observability Architect | Netherlands | Remote**
+https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote
 
