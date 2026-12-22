@@ -1,111 +1,89 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (21/12/2026)
+Segue nossa lista de vagas de hoje! (22/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Staff Software Engineer - M365**
-https://jobicy.com/jobs/170286-staff-software-engineer-m365
+**Sr. Clinical Research Associate (Poland)**
+https://jobicy.com/jobs/170508-sr-clinical-research-associate-poland-2
 
-**Senior Security Engineer - AppSec**
-https://jobicy.com/jobs/170285-senior-security-engineer-appsec
+**Advanced Support Specialist, Reports**
+https://jobicy.com/jobs/170506-advanced-support-specialist-reports
 
-**Director, ISV Partnerships**
-https://jobicy.com/jobs/170282-director-isv-partnerships
+**Project Coordinator**
+https://jobicy.com/jobs/170502-project-coordinator
 
-**Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote**
-https://jobicy.com/jobs/170277-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-2
+**Senior Solutions Engineer | France | Remote**
+https://jobicy.com/jobs/170490-senior-solutions-engineer-france-remote
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**garden3d: Motion Designer**
-https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
+**Staff Security Engineer**
+https://jobicy.com/jobs/170484-staff-security-engineer-5
 
---- TYPESCRIPT / JAVASCRIPT ---
+**Senior AI Enablement Engineer**
+https://jobicy.com/jobs/170478-senior-ai-enablement-engineer
 
-**Senior Security Engineer**
-https://jobicy.com/jobs/170289-senior-security-engineer-8
+**Principal Architect**
+https://jobicy.com/jobs/170459-principal-architect
 
-**SGS: Quality Engineering Lead**
-https://weworkremotely.com/remote-jobs/sgs-quality-engineering-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
-
-**Zoom: Staff Product Security Engineer**
-https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Vercel: Solutions Architect Lead, Japan**
+https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- JAVA / SPRING BOOT ---
 
-**Principal Software Engineer, Data Lakes**
-https://jobicy.com/jobs/170261-principal-software-engineer-data-lakes-3
+**Test Automation Engineer (f/m/d)**
+https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2
 
-**Unisys: Cloud Architect**
-https://weworkremotely.com/remote-jobs/unisys-cloud-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**(Senior) Java Test Automation Engineer (m/f/d)**
+https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2
 
 --- C# / .NET ---
 
-**agiloft: Staff DevOps Engineer**
-https://weworkremotely.com/remote-jobs/agiloft-staff-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Site Reliability Engineer**
+https://jobicy.com/jobs/170491-site-reliability-engineer-10
 
-**HighLevel: Sr. Litigation & IP Counsel**
-https://weworkremotely.com/remote-jobs/highlevel-sr-litigation-ip-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**ClickHouse: Solutions Architect - Spain**
+https://weworkremotely.com/remote-jobs/clickhouse-solutions-architect-spain?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Rackspace: Network Security Architect - IN**
-https://weworkremotely.com/remote-jobs/rackspace-network-security-architect-in?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**Thomson Reuters: AI Solutions Architect**
+https://weworkremotely.com/remote-jobs/thomson-reuters-ai-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Red Hat: Site Reliability Engineer**
-https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
---- PYTHON / DJANGO / FASTAPI ---
-
-**LLM Engineer — Post-Training (Remote - Turkey)**
-https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey
-
-**LLM Engineer — Post-Training (Remote - Serbia)**
-https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia
-
-**LLM Engineer — Post-Training (Remote - Ireland)**
-https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland
-
-**LLM Engineer — Post-Training (Remote - Czech Republic)**
-https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic
+**CrowdStrike: Technical Support Engineer - Windows OS (Remote, GBR)**
+https://weworkremotely.com/remote-jobs/crowdstrike-technical-support-engineer-windows-os-remote-gbr?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- GO ---
 
-**English to Swedish Multimedia Content Reviewer (Apps & Games SME)**
-https://jobicy.com/jobs/170279-english-to-swedish-multimedia-content-reviewer-apps-games-sme
+**Strategy & Growth Leader, Global AI Sales**
+https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-strategy-growth-leader-global-ai-sales-443078
 
-**Staff AI Engineer, Grafana AI/ML | Sweden | Remote**
-https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2
-
-**Staff AI Engineer, Grafana AI/ML | Spain | Remote**
-https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2
-
-**Staff AI Engineer, Grafana AI/ML | Ireland | Remote**
-https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2
+**Ping Identity: Staff Site Reliability Engineer**
+https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- RUBY ON RAILS ---
 
-**Program Coordinator**
-https://jobicy.com/jobs/170291-program-coordinator
+**NVIDIA: Global Account Manager, Developer Relations - Google**
+https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Software Engineer - Wallets**
-https://jobicy.com/jobs/170281-software-engineer-wallets
+**ŌURA: Staff Solutions Architect**
+https://weworkremotely.com/remote-jobs/oura-staff-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Thomson Reuters: Senior AI Solutions Architect - Noetica**
-https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Reddit: Staff Machine Learning Engineer, Ads**
+https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Unisys: Senior Delivery Manager - Cloud and Infra Managed Services Operations**
-https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Ping Identity: Contract Support Analyst**
+https://weworkremotely.com/remote-jobs/ping-identity-contract-support-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Product Designer**
-https://jobicy.com/jobs/170298-senior-product-designer-26
+**Employee Relations Advisor, EU**
+https://jobicy.com/jobs/170496-employee-relations-advisor-eu
 
-**Staff AI Engineer, Grafana AI/ML | Germany | Remote**
-https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2
+**Payments & Lending Counsel**
+https://jobicy.com/jobs/170455-payments-lending-counsel
 
-**Senior Observability Architect | UK | Remote**
-https://jobicy.com/jobs/170267-senior-observability-architect-uk-remote
+**Senior Project Manager**
+https://jobicy.com/jobs/170439-senior-project-manager-3
 
-**Senior Observability Architect | Netherlands | Remote**
-https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote
+**ŌURA: Business Manager, Product Pricing & Forecasting**
+https://weworkremotely.com/remote-jobs/oura-business-manager-product-pricing-forecasting?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
