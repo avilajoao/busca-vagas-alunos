@@ -1,105 +1,88 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (23/12/2026)
+Segue nossa lista de vagas de hoje! (24/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Lead Sales Operations Specialist**
-https://jobicy.com/jobs/170879-lead-sales-operations-specialist
+**Cybersecurity Sales Engineer**
+https://jobicy.com/jobs/171145-cybersecurity-sales-engineer
 
-**Senior Product Analyst, Digital Measurement**
-https://jobicy.com/jobs/170877-senior-product-analyst-digital-measurement
+**Account Executive, Commercial**
+https://jobicy.com/jobs/171124-account-executive-commercial-3
 
-**Lead Sales Enablement Specialist**
-https://jobicy.com/jobs/170870-lead-sales-enablement-specialist
+**Senior Global Partner Specialist - USA**
+https://jobicy.com/jobs/171102-senior-global-partner-specialist-usa
 
-**Data Platform Enablement Lead**
-https://jobicy.com/jobs/170867-data-platform-enablement-lead
+**Syneos Health: Sr Regulatory Associate**
+https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Regional Sales Manager - DACH**
-https://jobicy.com/jobs/170872-regional-sales-manager-dach
-
-**Technical Account Manager (Public Sector)**
-https://jobicy.com/jobs/170842-technical-account-manager-public-sector
-
-**Senior Mobile Engineer iOS & Android (m/f/d)**
-https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-france-320238
-
-**Lemon.io: Senior React Full-stack Developer**
-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**BSA/AML Officer**
+https://jobicy.com/jobs/171135-bsa-aml-officer
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**GliaCell Technologies: Junior Java Software Engineer**
-https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+**Forward Deployed Engineer, Payments**
+https://jobicy.com/jobs/171138-forward-deployed-engineer-payments
 
---- JAVA / SPRING BOOT ---
-
-**Senior Backend Engineer Architecture (m/f/d)**
-https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-france-153206
+**Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)**
+https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146
 
 --- C# / .NET ---
 
-**BrowserStack: Account Manager - Strategic Sales**
-https://weworkremotely.com/remote-jobs/browserstack-account-manager-strategic-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**CrowdStrike: Network Development Engineer, IT Cloud & Infrastructure (Remote)**
+https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**ClickHouse: Staff Product Manager, Compliance**
-https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**SailPoint: Enterprise Sales Representative**
+https://weworkremotely.com/remote-jobs/sailpoint-enterprise-sales-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**Thomson Reuters: Tax Advisory AI Solutions Specialist**
-https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**CrowdStrike: DevOps Engineer (Remote)**
+https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Unisys: Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)**
-https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**ClickHouse: Senior Manager, Solution Architecture - SEMEA and Israel**
+https://weworkremotely.com/remote-jobs/clickhouse-senior-manager-solution-architecture-semea-and-israel?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)**
-https://jobicy.com/jobs/170878-senior-detection-response-engineer-secops-100-remote-within-spain
+**Senior Software Engineer | Framework**
+https://jobicy.com/jobs/171164-senior-software-engineer-framework
 
-**Senior Detection & Response Engineer (SecOps) (100% Remote within Poland)**
-https://jobicy.com/jobs/170868-senior-detection-response-engineer-secops-100-remote-within-poland
+**Vultr: Senior Network Engineer - 3rd Shift**
+https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Senior Partner Architect, AWS**
-https://jobicy.com/jobs/170854-senior-partner-architect-aws
+**TRM Labs: Software Engineer, Marketing AI & Automation**
+https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Machine Learning Engineer (Part-Time | French & English)**
-https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718
+**BeyondTrust: Cyber Defense Engineer**
+https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- GO ---
 
-**Lead Solutions Engineer**
-https://jobicy.com/jobs/170856-lead-solutions-engineer-5
+**Account Executive, Commercial Accounts**
+https://jobicy.com/jobs/171129-account-executive-commercial-accounts-2
 
-**Senior Product Manager (m/f/d)**
-https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-product-manager-france-111767
+**Tilt: Agentic Training Engineer**
+https://weworkremotely.com/remote-jobs/tilt-agentic-training-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- RUBY ON RAILS ---
 
-**TTEC Digital: Senior Manager, Data Engineering**
-https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Docker: [CONTRACT] Finance Systems Specialist/Lead (Pigment)**
+https://weworkremotely.com/remote-jobs/docker-contract-finance-systems-specialist-lead-pigment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Unisys: System Engineer - Incident Response Support Team**
-https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Fiserv: CashFlow Central Program Manager**
+https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Red Hat: Strategic Accounts Manager**
-https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**NVIDIA: Senior Solutions Architect, Deployment Readiness Engineering - DSX OS**
+https://weworkremotely.com/remote-jobs/nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Red Hat: AI Sales Specialist - Telco & Cable**
-https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Fiserv: Technical Consultant**
+https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Head of Marketing Compliance**
-https://jobicy.com/jobs/170862-head-of-marketing-compliance-3
+**Senior Sales Engineer, Financial Services**
+https://jobicy.com/jobs/171158-senior-sales-engineer-financial-services-2
 
-**Channel Sales Engineer - UAE**
-https://jobicy.com/jobs/170858-channel-sales-engineer-uae
-
-**Senior Program Manager, Network Infrastructure**
-https://jobicy.com/jobs/170841-senior-program-manager-network-infrastructure
-
-**Majors Account Executive, DACH**
-https://jobicy.com/jobs/170838-majors-account-executive-dach
+**Data Privacy Compliance Specialist**
+https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144
 
