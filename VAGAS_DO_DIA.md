@@ -1,127 +1,91 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (25/12/2026)
+Segue nossa lista de vagas de hoje! (26/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Community & Belonging Partner**
-https://jobicy.com/jobs/171508-community-belonging-partner
+**Senior Software Engineer (AI Tooling Platform)**
+https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform
 
-**Commercial Account Executive - Mid-Market, East**
-https://jobicy.com/jobs/171504-commercial-account-executive-mid-market-east-2
+**Senior Software Developer: Inference Infrastructure (Token Factory)**
+https://jobicy.com/jobs/171823-senior-software-developer-inference-infrastructure-token-factory
 
-**Commercial Account Executive, Financial Services - US Midwest**
-https://jobicy.com/jobs/171498-commercial-account-executive-financial-services-us-midwest
+**Senior Site Reliability Engineer (Data Platform)**
+https://jobicy.com/jobs/171822-senior-site-reliability-engineer-data-platform-2
 
-**Senior Sales Engineer - Perth**
-https://jobicy.com/jobs/171490-senior-sales-engineer-perth-2
+**Senior Product Analyst / Data Scientist**
+https://jobicy.com/jobs/171821-senior-product-analyst-data-scientist-2
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Senior Technical Account Manager - Strategic Services (EMEA)**
-https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2
+**Senior Fullstack Engineer**
+https://jobicy.com/jobs/171819-senior-fullstack-engineer-7
 
-**CrowdStrike: Incident Response Senior Consultant**
-https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Senior Customer AI Engineer - Token Factory**
+https://jobicy.com/jobs/171817-senior-customer-ai-engineer-token-factory-3
+
+**Product Manager, ZoneProcure**
+https://jobicy.com/jobs/171781-product-manager-zoneprocure
+
+**Senior Sales Development Representative - 4 Day Week + Remote**
+https://jobicy.com/jobs/171770-senior-sales-development-representative-4-day-week-remote-2
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Senior Backend Engineer, Cloud Platform**
-https://jobicy.com/jobs/171487-senior-backend-engineer-cloud-platform-2
+**Software Engineer Intern**
+https://jobicy.com/jobs/171777-software-engineer-intern
 
-**Senior Backend Engineer**
-https://jobicy.com/jobs/171483-senior-backend-engineer-22
-
-**Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)**
-https://jobicy.com/jobs/171480-senior-full-stack-engineer-nest-js-vue-js-remote-brazil
-
-**Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)**
-https://jobicy.com/jobs/171478-senior-front-end-engineer-vue-js-typescript-remote-brazil
-
---- ANGULAR ---
-
-**Senior Product Engineer (m/f/x)**
-https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291
+**Senior/Staff Product Engineer (Full Stack) (m/f/d)**
+https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050
 
 --- JAVA / SPRING BOOT ---
 
-**Software Engineer (Remote - Contractor)**
-https://jobicy.com/jobs/171493-software-engineer-remote-contractor-3
-
-**Engineering Manager, Commercial Systems**
-https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2
+**AI Process Forward Deployed Engineer**
+https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163
 
 --- C# / .NET ---
 
-**MailerLite: Senior Technical Recruiter**
-https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
+**Red Hat: Sales Account Manager 2**
+https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
-**Appleseed: (Senior) Behavioral Researcher & Strategist**
-https://weworkremotely.com/remote-jobs/appleseed-senior-behavioral-researcher-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs
-
-**CrowdStrike: CrowdStrike Next-Gen SIEM Associate Consultant (Remote)**
-https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**Reddit: Machine Learning Platform Engineer**
-https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**CrowdStrike: Digital Product Manager - Site UX (Remote)**
+https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**MLOps Field Engineer**
-https://jobicy.com/jobs/171516-mlops-field-engineer
+**Senior HPC Cluster Engineer**
+https://jobicy.com/jobs/171820-senior-hpc-cluster-engineer-3
 
-**Technical Support Engineer II – Channel Data Management (CDM)**
-https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm
+**Senior Data Engineer**
+https://jobicy.com/jobs/171818-senior-data-engineer-18
 
-**Senior SecOps Engineer**
-https://jobicy.com/jobs/171474-senior-secops-engineer-3
+**Security Solutions Engineer**
+https://jobicy.com/jobs/171816-security-solutions-engineer-4
 
-**Lead Sales Engineer**
-https://jobicy.com/jobs/171469-lead-sales-engineer
+**Data Engineering Intern**
+https://jobicy.com/jobs/171807-data-engineering-intern-3
 
 --- GO ---
 
-**Sales Account Executive, Public Sector**
-https://jobicy.com/jobs/171489-sales-account-executive-public-sector-3
+**Senior Technical Support Engineer**
+https://jobicy.com/jobs/171815-senior-technical-support-engineer-4
 
-**Sales Account Executive 2 - Enterprise**
-https://jobicy.com/jobs/171488-sales-account-executive-2-enterprise-2
+**Technical Account Manager (Mexico)**
+https://jobicy.com/jobs/171798-technical-account-manager-mexico-2
 
-**English to Slovak UI & Marketing Linguist**
-https://jobicy.com/jobs/171479-english-to-slovak-ui-marketing-linguist
+**Director, New Business Sales North**
+https://jobicy.com/jobs/171797-director-new-business-sales-north
 
-**English to Serbian (Cyrillic) UI & Marketing Linguist**
-https://jobicy.com/jobs/171477-english-to-serbian-cyrillic-ui-marketing-linguist
-
---- RUBY ON RAILS ---
-
-**Reddit: Senior Machine Learning Platform Engineer**
-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**Ping Identity: Technical Trainer**
-https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**Comfrt: Senior Designer – Denim**
-https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
-
-**NVIDIA: Senior Production Engineer, Object Store - DGX Cloud**
-https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
---- BANCOS DE DADOS (SQL / NOSQL) ---
-
-**Senior Site Reliability Engineer - Public Cloud**
-https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud
+**Sales Engineer, SE Desk- Mexico**
+https://jobicy.com/jobs/171793-sales-engineer-se-desk-mexico
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Regional Sales Director, Data Security - EMEA & APJ**
-https://jobicy.com/jobs/171486-regional-sales-director-data-security-emea-apj
+**AI Agent Engineer - US Remote**
+https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote
 
-**Principal AI Security Specialist, BeNeLux & Nordics**
-https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2
+**Engineering Manager, Product Engineering**
+https://jobicy.com/jobs/171783-engineering-manager-product-engineering-2
 
-**Strategic Account Executive, Life Science**
-https://jobicy.com/jobs/171473-strategic-account-executive-life-science-3
-
-**Engineering Manager - Distributed Systems, Python / Go**
-https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2
+**Project Manager EMEA, Production**
+https://www.arbeitnow.com/jobs/companies/lilt-production/remote-project-manager-emea-production-409124
 
