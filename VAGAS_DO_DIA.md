@@ -1,51 +1,65 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (27/12/2026)
+Segue nossa lista de vagas de hoje! (28/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Staff Software Engineer - Revenue Intelligence**
-https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2
+**Manager, Identity and Access Management**
+https://jobicy.com/jobs/172508-manager-identity-and-access-management
 
-**Accounting Specialist - Thailand**
-https://jobicy.com/jobs/172162-accounting-specialist-thailand
+**Digital Media Specialist**
+https://jobicy.com/jobs/172502-digital-media-specialist
 
-**Account Manager**
-https://jobicy.com/jobs/172153-account-manager-30
+**Outreach Marketing Specialist with German (Maternity Leave Cover)**
+https://jobicy.com/jobs/172498-outreach-marketing-specialist-with-german-maternity-leave-cover
 
-**Analyst - FRENCH speaking**
-https://jobicy.com/jobs/172145-analyst-french-speaking-2
+**Principal, Product Learning & Development**
+https://jobicy.com/jobs/172497-principal-product-learning-development
+
+--- REACT / NEXT.JS / REACT NATIVE ---
+
+**Principal Software Engineer- Observability**
+https://jobicy.com/jobs/172487-principal-software-engineer-observability
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Solutions Engineer**
-https://jobicy.com/jobs/172133-solutions-engineer-10
+**Staff Platform Security Engineer (Security)**
+https://jobicy.com/jobs/172471-staff-platform-security-engineer-security-2
+
+--- JAVA / SPRING BOOT ---
+
+**Manager, Software Engineering**
+https://jobicy.com/jobs/172493-manager-software-engineering-3
+
+**Machine Learning Engineer L3**
+https://jobicy.com/jobs/172492-machine-learning-engineer-l3
+
+**Machine Learning Engineer L2**
+https://jobicy.com/jobs/172490-machine-learning-engineer-l2
 
 --- C# / .NET ---
 
-**Customer Success Manager**
-https://jobicy.com/jobs/172136-customer-success-manager-77
+**CrowdStrike: Sr. Data Governance Product Manager (Remote)**
+https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Account Executive**
-https://jobicy.com/jobs/172128-account-executive-51
-
---- PYTHON / DJANGO / FASTAPI ---
-
-**Senior Data Scientist - Research EU/UK (m/f/x)**
-https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525
+**Red Hat: Sales Account Manager**
+https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- GO ---
 
-**Account Director**
-https://jobicy.com/jobs/172134-account-director-5
-
-**Lead Engineer (US)**
-https://jobicy.com/jobs/172130-lead-engineer-us
-
-**Field CTO**
-https://jobicy.com/jobs/172116-field-cto-3
+**Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)**
+https://jobicy.com/jobs/172506-senior-software-engineer-ii-mobile-revenue-experiences-ai-native
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Technical Account Manager (EMEA)**
-https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2
+**Partner Sales Manager - United States**
+https://jobicy.com/jobs/172503-partner-sales-manager-united-states
+
+**Principal Engineer, Cloud Security**
+https://jobicy.com/jobs/172495-principal-engineer-cloud-security
+
+**Creative Operations Manager**
+https://jobicy.com/jobs/172485-creative-operations-manager-2
+
+**Brand Designer**
+https://jobicy.com/jobs/172481-brand-designer-3
 
