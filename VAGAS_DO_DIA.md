@@ -1,65 +1,77 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (28/12/2026)
+Segue nossa lista de vagas de hoje! (29/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Manager, Identity and Access Management**
-https://jobicy.com/jobs/172508-manager-identity-and-access-management
+**Sales Manager - France**
+https://jobicy.com/jobs/173137-sales-manager-france-2
 
-**Digital Media Specialist**
-https://jobicy.com/jobs/172502-digital-media-specialist
+**Professional Services Integrations Consultant**
+https://jobicy.com/jobs/173135-professional-services-integrations-consultant
 
-**Outreach Marketing Specialist with German (Maternity Leave Cover)**
-https://jobicy.com/jobs/172498-outreach-marketing-specialist-with-german-maternity-leave-cover
+**Strategic Account Executive 3 (Central EMEA)**
+https://jobicy.com/jobs/173101-strategic-account-executive-3-central-emea-2
 
-**Principal, Product Learning & Development**
-https://jobicy.com/jobs/172497-principal-product-learning-development
+**Staff Data Engineer**
+https://jobicy.com/jobs/173099-staff-data-engineer
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Principal Software Engineer- Observability**
-https://jobicy.com/jobs/172487-principal-software-engineer-observability
-
---- TYPESCRIPT / JAVASCRIPT ---
-
-**Staff Platform Security Engineer (Security)**
-https://jobicy.com/jobs/172471-staff-platform-security-engineer-security-2
-
---- JAVA / SPRING BOOT ---
-
-**Manager, Software Engineering**
-https://jobicy.com/jobs/172493-manager-software-engineering-3
-
-**Machine Learning Engineer L3**
-https://jobicy.com/jobs/172492-machine-learning-engineer-l3
-
-**Machine Learning Engineer L2**
-https://jobicy.com/jobs/172490-machine-learning-engineer-l2
+**Product Engineer**
+https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520
 
 --- C# / .NET ---
 
-**CrowdStrike: Sr. Data Governance Product Manager (Remote)**
-https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**NVIDIA: Senior System Software Engineer**
+https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Red Hat: Sales Account Manager**
-https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+--- PYTHON / DJANGO / FASTAPI ---
+
+**Solutions Engineer - Critical Infrastructure**
+https://jobicy.com/jobs/173120-solutions-engineer-critical-infrastructure-2
+
+**Senior/Staff Software Engineer, Data Pipeline**
+https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2
+
+**Senior Application Security Engineer**
+https://jobicy.com/jobs/173103-senior-application-security-engineer
+
+**Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)**
+https://jobicy.com/jobs/173095-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-2
 
 --- GO ---
 
-**Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)**
-https://jobicy.com/jobs/172506-senior-software-engineer-ii-mobile-revenue-experiences-ai-native
+**German to Swiss French - Life Sciences Linguist**
+https://jobicy.com/jobs/173134-german-to-swiss-french-life-sciences-linguist
+
+**Field Operations Specialist (Queensland)**
+https://jobicy.com/jobs/173100-field-operations-specialist-queensland-2
+
+**Staff Developer Relations Engineer**
+https://jobicy.com/jobs/173096-staff-developer-relations-engineer-2
+
+**VP, Sales**
+https://jobicy.com/jobs/173093-vp-sales-3
+
+--- RUBY ON RAILS ---
+
+**Senior Director, Solutions Engineering**
+https://jobicy.com/jobs/173080-senior-director-solutions-engineering-4
+
+**Senior Elixir Engineer**
+https://www.arbeitnow.com/jobs/companies/driftrock/remote-senior-elixir-engineer-germany-106507
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Partner Sales Manager - United States**
-https://jobicy.com/jobs/172503-partner-sales-manager-united-states
+**Partner Solutions Architect**
+https://jobicy.com/jobs/173094-partner-solutions-architect
 
-**Principal Engineer, Cloud Security**
-https://jobicy.com/jobs/172495-principal-engineer-cloud-security
+**Sales Manager**
+https://jobicy.com/jobs/173087-sales-manager
 
-**Creative Operations Manager**
-https://jobicy.com/jobs/172485-creative-operations-manager-2
+**Software Engineering Manager, Managed Gateways SREs**
+https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres
 
-**Brand Designer**
-https://jobicy.com/jobs/172481-brand-designer-3
+**Chief Product & Technology Officer (CPTO)**
+https://jobicy.com/jobs/173081-chief-product-technology-officer-cpto
 
