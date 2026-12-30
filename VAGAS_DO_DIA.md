@@ -1,77 +1,100 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (29/12/2026)
+Segue nossa lista de vagas de hoje! (30/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Sales Manager - France**
-https://jobicy.com/jobs/173137-sales-manager-france-2
+**Senior Site Reliability Engineer (SRE, Compute Node Team)**
+https://jobicy.com/jobs/173499-senior-site-reliability-engineer-sre-compute-node-team
 
-**Professional Services Integrations Consultant**
-https://jobicy.com/jobs/173135-professional-services-integrations-consultant
+**Senior Site Reliability Engineer (SRE)**
+https://jobicy.com/jobs/173498-senior-site-reliability-engineer-sre
 
-**Strategic Account Executive 3 (Central EMEA)**
-https://jobicy.com/jobs/173101-strategic-account-executive-3-central-emea-2
+**Director, Channel Operations**
+https://jobicy.com/jobs/173475-director-channel-operations
 
-**Staff Data Engineer**
-https://jobicy.com/jobs/173099-staff-data-engineer
+**Senior Site Reliability Engineer (DevTools)**
+https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Product Engineer**
-https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520
+**Software Engineer II, Risk Engineering**
+https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering
+
+**Senior Endpoint Management Engineer**
+https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314
+
+--- TYPESCRIPT / JAVASCRIPT ---
+
+**Senior Data Engineer (TypeScript) - Real Estate - Brazil**
+https://jobicy.com/jobs/173469-senior-data-engineer-typescript-real-estate-brazil
+
+**Senior Data Engineer (TypeScript) - Real Estate - Mexico**
+https://jobicy.com/jobs/173467-senior-data-engineer-typescript-real-estate-mexico
+
+**Senior Game Mathematician**
+https://jobicy.com/jobs/173464-senior-game-mathematician
 
 --- C# / .NET ---
 
-**NVIDIA: Senior System Software Engineer**
-https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**CrowdStrike: Forward Deployed Sales Engineer, Corporate - AI (Remote)**
+https://weworkremotely.com/remote-jobs/crowdstrike-forward-deployed-sales-engineer-corporate-ai-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Fluent, LLC: Senior Data Engineer (Databricks)**
+https://weworkremotely.com/remote-jobs/fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Thomson Reuters: Senior Product Manager, CRM & GTM Systems**
+https://weworkremotely.com/remote-jobs/thomson-reuters-senior-product-manager-crm-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+
+**CrowdStrike: Manager, Forward Deployed Engineering, Enterprise (Remote, COL)**
+https://weworkremotely.com/remote-jobs/crowdstrike-manager-forward-deployed-engineering-enterprise-remote-col?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Solutions Engineer - Critical Infrastructure**
-https://jobicy.com/jobs/173120-solutions-engineer-critical-infrastructure-2
+**Deployment Strategist - South Korea**
+https://jobicy.com/jobs/173510-deployment-strategist-south-korea
 
-**Senior/Staff Software Engineer, Data Pipeline**
-https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2
+**Senior ML Engineer (Agentic Search)**
+https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search
 
-**Senior Application Security Engineer**
-https://jobicy.com/jobs/173103-senior-application-security-engineer
+**Senior Machine Learning Engineer, LLM Inference Optimization**
+https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization
 
-**Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)**
-https://jobicy.com/jobs/173095-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-2
+**Insights Associate - Retail**
+https://jobicy.com/jobs/173457-insights-associate-retail-2
 
 --- GO ---
 
-**German to Swiss French - Life Sciences Linguist**
-https://jobicy.com/jobs/173134-german-to-swiss-french-life-sciences-linguist
+**Account Executive - Enterprise - Financial Services**
+https://jobicy.com/jobs/173513-account-executive-enterprise-financial-services
 
-**Field Operations Specialist (Queensland)**
-https://jobicy.com/jobs/173100-field-operations-specialist-queensland-2
+**Channel Account Manager, Global**
+https://jobicy.com/jobs/173503-channel-account-manager-global
 
-**Staff Developer Relations Engineer**
-https://jobicy.com/jobs/173096-staff-developer-relations-engineer-2
+**Director, New Vertical Sales - Auto Loans**
+https://jobicy.com/jobs/173448-director-new-vertical-sales-auto-loans-2
 
-**VP, Sales**
-https://jobicy.com/jobs/173093-vp-sales-3
+**Associate Demand Generation Manager**
+https://jobicy.com/jobs/173447-associate-demand-generation-manager-2
 
 --- RUBY ON RAILS ---
 
-**Senior Director, Solutions Engineering**
-https://jobicy.com/jobs/173080-senior-director-solutions-engineering-4
-
 **Senior Elixir Engineer**
-https://www.arbeitnow.com/jobs/companies/driftrock/remote-senior-elixir-engineer-germany-106507
+https://www.arbeitnow.nl/jobs/companies/driftrock/remote-senior-elixir-engineer-netherlands-415664
+
+**Keeper Security: Community Manager**
+https://weworkremotely.com/remote-jobs/keeper-security-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Zscaler: Transformation Architect - Northern Europe**
+https://weworkremotely.com/remote-jobs/zscaler-transformation-architect-northern-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+**Bybit: EU Product Operations Expert - Assets & Liquidity**
+https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Partner Solutions Architect**
-https://jobicy.com/jobs/173094-partner-solutions-architect
+**Senior Infrastructure (Cloud) Security Engineer**
+https://jobicy.com/jobs/173471-senior-infrastructure-cloud-security-engineer-2
 
-**Sales Manager**
-https://jobicy.com/jobs/173087-sales-manager
-
-**Software Engineering Manager, Managed Gateways SREs**
-https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres
-
-**Chief Product & Technology Officer (CPTO)**
-https://jobicy.com/jobs/173081-chief-product-technology-officer-cpto
+**NielsenIQ: Associate Client Manager - Retail**
+https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
