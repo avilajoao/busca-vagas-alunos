@@ -1,100 +1,76 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (30/12/2026)
+Segue nossa lista de vagas de hoje! (31/12/2026)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Senior Site Reliability Engineer (SRE, Compute Node Team)**
-https://jobicy.com/jobs/173499-senior-site-reliability-engineer-sre-compute-node-team
+**Strategic Account Director, Agency Partnerships**
+https://jobicy.com/jobs/173845-strategic-account-director-agency-partnerships
 
-**Senior Site Reliability Engineer (SRE)**
-https://jobicy.com/jobs/173498-senior-site-reliability-engineer-sre
+**Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)**
+https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one
 
-**Director, Channel Operations**
-https://jobicy.com/jobs/173475-director-channel-operations
-
-**Senior Site Reliability Engineer (DevTools)**
-https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools
+**Commercial Account Executive, Acquisition | Remote | Netherlands**
+https://jobicy.com/jobs/173806-commercial-account-executive-acquisition-remote-netherlands
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Software Engineer II, Risk Engineering**
-https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering
-
-**Senior Endpoint Management Engineer**
-https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314
+**Senior Site Reliability Engineer (SRE) m/f/x**
+https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**Senior Data Engineer (TypeScript) - Real Estate - Brazil**
-https://jobicy.com/jobs/173469-senior-data-engineer-typescript-real-estate-brazil
-
-**Senior Data Engineer (TypeScript) - Real Estate - Mexico**
-https://jobicy.com/jobs/173467-senior-data-engineer-typescript-real-estate-mexico
-
-**Senior Game Mathematician**
-https://jobicy.com/jobs/173464-senior-game-mathematician
+**DevEx Engineering Manager**
+https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714
 
 --- C# / .NET ---
 
-**CrowdStrike: Forward Deployed Sales Engineer, Corporate - AI (Remote)**
-https://weworkremotely.com/remote-jobs/crowdstrike-forward-deployed-sales-engineer-corporate-ai-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Samsara: Regional Sales Director, Asset Tags, Product Specialists**
+https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Fluent, LLC: Senior Data Engineer (Databricks)**
-https://weworkremotely.com/remote-jobs/fluent-llc-senior-data-engineer-databricks?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Samsara: Regional Sales Director, Connected Asset Maintenance, Product Specialists**
+https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
-**Thomson Reuters: Senior Product Manager, CRM & GTM Systems**
-https://weworkremotely.com/remote-jobs/thomson-reuters-senior-product-manager-crm-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Hiver: Onboarding & Implementation Specialist**
+https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
-**CrowdStrike: Manager, Forward Deployed Engineering, Enterprise (Remote, COL)**
-https://weworkremotely.com/remote-jobs/crowdstrike-manager-forward-deployed-engineering-enterprise-remote-col?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Keeper Security: Technical Implementation Specialist**
+https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Deployment Strategist - South Korea**
-https://jobicy.com/jobs/173510-deployment-strategist-south-korea
+**Senior Integration Specialist**
+https://jobicy.com/jobs/173833-senior-integration-specialist
 
-**Senior ML Engineer (Agentic Search)**
-https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search
-
-**Senior Machine Learning Engineer, LLM Inference Optimization**
-https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization
-
-**Insights Associate - Retail**
-https://jobicy.com/jobs/173457-insights-associate-retail-2
+**Senior Data Scientist - Research EU/UK (m/f/x)**
+https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828
 
 --- GO ---
 
-**Account Executive - Enterprise - Financial Services**
-https://jobicy.com/jobs/173513-account-executive-enterprise-financial-services
+**Account Executive, Mid Market (TOLA)**
+https://jobicy.com/jobs/173848-account-executive-mid-market-tola
 
-**Channel Account Manager, Global**
-https://jobicy.com/jobs/173503-channel-account-manager-global
+**Account Executive, Mid Market (Southeast)**
+https://jobicy.com/jobs/173846-account-executive-mid-market-southeast
 
-**Director, New Vertical Sales - Auto Loans**
-https://jobicy.com/jobs/173448-director-new-vertical-sales-auto-loans-2
+**Account Executive, Mid Market (Northeast)**
+https://jobicy.com/jobs/173844-account-executive-mid-market-northeast
 
-**Associate Demand Generation Manager**
-https://jobicy.com/jobs/173447-associate-demand-generation-manager-2
+**Account Executive, Mid Market (Midwest)**
+https://jobicy.com/jobs/173842-account-executive-mid-market-midwest
 
 --- RUBY ON RAILS ---
 
-**Senior Elixir Engineer**
-https://www.arbeitnow.nl/jobs/companies/driftrock/remote-senior-elixir-engineer-netherlands-415664
+**Applied Product Manager, AI Agents**
+https://jobicy.com/jobs/173850-applied-product-manager-ai-agents
 
-**Keeper Security: Community Manager**
-https://weworkremotely.com/remote-jobs/keeper-security-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**Zscaler: Transformation Architect - Northern Europe**
-https://weworkremotely.com/remote-jobs/zscaler-transformation-architect-northern-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
-
-**Bybit: EU Product Operations Expert - Assets & Liquidity**
-https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+**Head of Financial Planning & Analysis**
+https://jobicy.com/jobs/173802-head-of-financial-planning-analysis-2
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Infrastructure (Cloud) Security Engineer**
-https://jobicy.com/jobs/173471-senior-infrastructure-cloud-security-engineer-2
+**Senior Software Engineer, Ad Platform**
+https://jobicy.com/jobs/173801-senior-software-engineer-ad-platform
 
-**NielsenIQ: Associate Client Manager - Retail**
-https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
+**Product Manager - Hexa AI**
+https://jobicy.com/jobs/173793-product-manager-hexa-ai
 
