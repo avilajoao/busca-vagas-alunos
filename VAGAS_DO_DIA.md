@@ -1,76 +1,84 @@
 **Hello Guys!**
-Segue nossa lista de vagas de hoje! (31/12/2026)
+Segue nossa lista de vagas de hoje! (01/01/2027)
 
 --- NODE.JS / EXPRESS / NESTJS ---
 
-**Strategic Account Director, Agency Partnerships**
-https://jobicy.com/jobs/173845-strategic-account-director-agency-partnerships
+**Principal Engineer, AI Agents, Harnesses and Applied AI**
+https://jobicy.com/jobs/174242-principal-engineer-ai-agents-harnesses-and-applied-ai
 
-**Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)**
-https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one
+**Senior Channel Account Manager**
+https://jobicy.com/jobs/174235-senior-channel-account-manager
 
-**Commercial Account Executive, Acquisition | Remote | Netherlands**
-https://jobicy.com/jobs/173806-commercial-account-executive-acquisition-remote-netherlands
+**Senior Security Engineer, Incident Response**
+https://jobicy.com/jobs/174231-senior-security-engineer-incident-response
+
+**Senior Software Engineer**
+https://jobicy.com/jobs/174217-senior-software-engineer-4
 
 --- REACT / NEXT.JS / REACT NATIVE ---
 
-**Senior Site Reliability Engineer (SRE) m/f/x**
-https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399
+**Mobile Engineer**
+https://jobicy.com/jobs/174222-mobile-engineer-3
+
+**Executive Communications Lead**
+https://jobicy.com/jobs/174213-executive-communications-lead
+
+**Principal Frontend Engineer**
+https://jobicy.com/jobs/174192-principal-frontend-engineer-2
+
+**Senior Software Engineer, Internally Deployed Products**
+https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2
 
 --- TYPESCRIPT / JAVASCRIPT ---
 
-**DevEx Engineering Manager**
-https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714
+**Principal Cloud Engineer, GCP**
+https://jobicy.com/jobs/174229-principal-cloud-engineer-gcp
 
 --- C# / .NET ---
 
-**Samsara: Regional Sales Director, Asset Tags, Product Specialists**
-https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
-
-**Samsara: Regional Sales Director, Connected Asset Maintenance, Product Specialists**
-https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
-
-**Hiver: Onboarding & Implementation Specialist**
-https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
-
-**Keeper Security: Technical Implementation Specialist**
-https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+**Resolv.Global: Customer Care Representative**
+https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs
 
 --- PYTHON / DJANGO / FASTAPI ---
 
-**Senior Integration Specialist**
-https://jobicy.com/jobs/173833-senior-integration-specialist
-
-**Senior Data Scientist - Research EU/UK (m/f/x)**
-https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828
+**Revenue Accounting Manager | United States | Remote**
+https://jobicy.com/jobs/174193-revenue-accounting-manager-united-states-remote
 
 --- GO ---
 
-**Account Executive, Mid Market (TOLA)**
-https://jobicy.com/jobs/173848-account-executive-mid-market-tola
+**Core Enterprise Account Executive EST/CST**
+https://jobicy.com/jobs/174223-core-enterprise-account-executive-est-cst-2
 
-**Account Executive, Mid Market (Southeast)**
-https://jobicy.com/jobs/173846-account-executive-mid-market-southeast
+**Core Account Executive**
+https://jobicy.com/jobs/174220-core-account-executive
 
-**Account Executive, Mid Market (Northeast)**
-https://jobicy.com/jobs/173844-account-executive-mid-market-northeast
-
-**Account Executive, Mid Market (Midwest)**
-https://jobicy.com/jobs/173842-account-executive-mid-market-midwest
+**Account Executive, Field Sales**
+https://jobicy.com/jobs/174214-account-executive-field-sales-2
 
 --- RUBY ON RAILS ---
 
-**Applied Product Manager, AI Agents**
-https://jobicy.com/jobs/173850-applied-product-manager-ai-agents
+**Business Development Lead**
+https://jobicy.com/jobs/174219-business-development-lead-2
 
-**Head of Financial Planning & Analysis**
-https://jobicy.com/jobs/173802-head-of-financial-planning-analysis-2
+--- BANCOS DE DADOS (SQL / NOSQL) ---
+
+**VP, Strategic Alliances - USA**
+https://jobicy.com/jobs/174250-vp-strategic-alliances-usa
+
+**Senior Account Executive - Public Sector (FedCiv)**
+https://jobicy.com/jobs/174240-senior-account-executive-public-sector-fedciv
 
 --- DEVOPS & NUVEM (DOCKER / AWS / K8S) ---
 
-**Senior Software Engineer, Ad Platform**
-https://jobicy.com/jobs/173801-senior-software-engineer-ad-platform
+**Global Director, Total Rewards**
+https://jobicy.com/jobs/174246-global-director-total-rewards
 
-**Product Manager - Hexa AI**
-https://jobicy.com/jobs/173793-product-manager-hexa-ai
+**VP, Architecture**
+https://jobicy.com/jobs/174245-vp-architecture
+
+**Director, Human Resources Business Partnerships**
+https://jobicy.com/jobs/174243-director-human-resources-business-partnerships
+
+**Principal Counsel, Litigation and Regulatory**
+https://jobicy.com/jobs/174241-principal-counsel-litigation-and-regulatory
 
